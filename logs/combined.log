@@ -1,0 +1,1776 @@
+{"level":"info","message":"🚀 WhatsApp Multi-Automation V2 running on port 3000","timestamp":"2025-11-11 15:34:59"}
+{"level":"info","message":"📱 Dashboard: http://localhost:3000/dashboard","timestamp":"2025-11-11 15:34:59"}
+{"level":"info","message":"🔐 Login: http://localhost:3000/login","timestamp":"2025-11-11 15:34:59"}
+{"level":"info","message":"🌍 Environment: development","timestamp":"2025-11-11 15:34:59"}
+{"level":"info","message":"Initializing WhatsApp Multi-Automation System V2...","timestamp":"2025-11-11 15:34:59"}
+{"level":"info","message":"Initializing 0 existing accounts...","timestamp":"2025-11-11 15:35:02"}
+{"level":"info","message":"Finished initializing existing accounts","timestamp":"2025-11-11 15:35:02"}
+{"level":"info","message":"System initialized successfully!","timestamp":"2025-11-11 15:35:02"}
+{"level":"info","message":"GET /login - ::1","timestamp":"2025-11-11 15:35:08"}
+{"level":"info","message":"GET /favicon.ico - ::1","timestamp":"2025-11-11 15:35:09"}
+{"level":"info","message":"POST /api/auth/login - ::1","timestamp":"2025-11-11 15:35:23"}
+{"level":"info","message":"Successful login for user: admin from IP: ::1","timestamp":"2025-11-11 15:35:24"}
+{"level":"info","message":"GET /dashboard - ::1","timestamp":"2025-11-11 15:35:25"}
+{"level":"info","message":"Client connected: hT2RKGk1LV5NLGVGAAAB","timestamp":"2025-11-11 15:35:25"}
+{"level":"info","message":"GET /api/messages - undefined","timestamp":"2025-11-11 15:35:25"}
+{"level":"info","message":"GET /api/accounts - undefined","timestamp":"2025-11-11 15:35:25"}
+{"level":"info","message":"POST /api/auth/login - ::1","timestamp":"2025-11-11 15:35:41"}
+{"level":"info","message":"Successful login for user: admin from IP: ::1","timestamp":"2025-11-11 15:35:41"}
+{"level":"info","message":"GET /dashboard - ::1","timestamp":"2025-11-11 15:35:42"}
+{"level":"info","message":"Client connected: fAysYd9ROYmzcO6QAAAD","timestamp":"2025-11-11 15:35:42"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 15:35:42"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 15:35:42"}
+{"level":"info","message":"GET /login - ::1","timestamp":"2025-11-11 15:35:57"}
+{"level":"info","message":"GET /dashboard - ::1","timestamp":"2025-11-11 15:35:57"}
+{"level":"info","message":"Client connected: io7rwhezT-LmU9NbAAAF","timestamp":"2025-11-11 15:35:57"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 15:35:57"}
+{"level":"info","message":"GET /api/messages - undefined","timestamp":"2025-11-11 15:35:57"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 15:36:08"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 15:36:08"}
+{"level":"info","message":"Client connected: SRekTDOiWn-b1L08AAAH","timestamp":"2025-11-11 15:36:08"}
+{"level":"info","message":"GET /api/accounts - undefined","timestamp":"2025-11-11 15:36:08"}
+{"level":"info","message":"Client disconnected: hT2RKGk1LV5NLGVGAAAB","timestamp":"2025-11-11 15:36:10"}
+{"level":"info","message":"POST /api/auth/login - ::1","timestamp":"2025-11-11 15:36:17"}
+{"level":"info","message":"Successful login for user: admin from IP: ::1","timestamp":"2025-11-11 15:36:17"}
+{"level":"info","message":"GET /dashboard - ::1","timestamp":"2025-11-11 15:36:19"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 15:36:19"}
+{"level":"info","message":"Client connected: Rzx4WhP6oqJTkPiNAAAJ","timestamp":"2025-11-11 15:36:19"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 15:36:19"}
+{"level":"info","message":"GET /api/accounts - undefined","timestamp":"2025-11-11 15:36:19"}
+{"level":"info","message":"Client disconnected: fAysYd9ROYmzcO6QAAAD","timestamp":"2025-11-11 15:36:27"}
+{"level":"info","message":"Client disconnected: io7rwhezT-LmU9NbAAAF","timestamp":"2025-11-11 15:36:42"}
+{"level":"info","message":"Client disconnected: SRekTDOiWn-b1L08AAAH","timestamp":"2025-11-11 15:36:53"}
+{"level":"info","message":"Client disconnected: Rzx4WhP6oqJTkPiNAAAJ","timestamp":"2025-11-11 15:37:04"}
+{"level":"info","message":"🚀 WhatsApp Multi-Automation V2 running on port 3000","timestamp":"2025-11-11 15:38:50"}
+{"level":"info","message":"📱 Dashboard: http://localhost:3000/dashboard","timestamp":"2025-11-11 15:38:50"}
+{"level":"info","message":"🔐 Login: http://localhost:3000/login","timestamp":"2025-11-11 15:38:50"}
+{"level":"info","message":"🌍 Environment: development","timestamp":"2025-11-11 15:38:50"}
+{"level":"info","message":"Initializing WhatsApp Multi-Automation System V2...","timestamp":"2025-11-11 15:38:50"}
+{"level":"info","message":"Initializing 0 existing accounts...","timestamp":"2025-11-11 15:38:51"}
+{"level":"info","message":"Finished initializing existing accounts","timestamp":"2025-11-11 15:38:51"}
+{"level":"info","message":"System initialized successfully!","timestamp":"2025-11-11 15:38:51"}
+{"level":"info","message":"GET /login - ::1","timestamp":"2025-11-11 15:38:56"}
+{"level":"info","message":"POST /api/auth/login - ::1","timestamp":"2025-11-11 15:39:08"}
+{"level":"info","message":"Successful login for user: admin from IP: ::1","timestamp":"2025-11-11 15:39:08"}
+{"level":"info","message":"POST /api/auth/login - ::1","timestamp":"2025-11-11 15:39:24"}
+{"level":"info","message":"Successful login for user: admin from IP: ::1","timestamp":"2025-11-11 15:39:24"}
+{"level":"info","message":"POST /api/auth/login - ::1","timestamp":"2025-11-11 15:39:28"}
+{"level":"info","message":"Successful login for user: admin from IP: ::1","timestamp":"2025-11-11 15:39:29"}
+{"level":"info","message":"POST /api/auth/login - ::1","timestamp":"2025-11-11 15:39:39"}
+{"level":"info","message":"Successful login for user: admin from IP: ::1","timestamp":"2025-11-11 15:39:39"}
+{"level":"info","message":"POST /api/auth/login - ::1","timestamp":"2025-11-11 15:40:10"}
+{"level":"info","message":"Successful login for user: admin from IP: ::1","timestamp":"2025-11-11 15:40:11"}
+{"level":"info","message":"POST /api/auth/login - ::1","timestamp":"2025-11-11 15:44:48"}
+{"level":"info","message":"Successful login for user: admin from IP: ::1","timestamp":"2025-11-11 15:44:48"}
+{"level":"info","message":"🚀 WhatsApp Multi-Automation V2 running on port 3000","timestamp":"2025-11-11 15:45:40"}
+{"level":"info","message":"📱 Dashboard: http://localhost:3000/dashboard","timestamp":"2025-11-11 15:45:40"}
+{"level":"info","message":"🔐 Login: http://localhost:3000/login","timestamp":"2025-11-11 15:45:40"}
+{"level":"info","message":"🌍 Environment: development","timestamp":"2025-11-11 15:45:40"}
+{"level":"info","message":"Initializing WhatsApp Multi-Automation System V2...","timestamp":"2025-11-11 15:45:40"}
+{"level":"info","message":"Initializing 0 existing accounts...","timestamp":"2025-11-11 15:45:42"}
+{"level":"info","message":"Finished initializing existing accounts","timestamp":"2025-11-11 15:45:42"}
+{"level":"info","message":"System initialized successfully!","timestamp":"2025-11-11 15:45:42"}
+{"level":"info","message":"GET /login - ::1","timestamp":"2025-11-11 15:45:45"}
+{"level":"info","message":"GET /login - ::1","timestamp":"2025-11-11 15:45:46"}
+{"level":"info","message":"POST /api/auth/login - ::1","timestamp":"2025-11-11 15:45:56"}
+{"level":"info","message":"Successful login for user: admin from IP: ::1","timestamp":"2025-11-11 15:45:56"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 15:45:57"}
+{"level":"info","message":"Client connected: TNA9TvF3D5gnJQ4eAAAB","timestamp":"2025-11-11 15:45:57"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 15:45:57"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 15:45:57"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 15:46:27"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 15:46:27"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 15:46:27"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 15:46:57"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 15:46:58"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 15:46:58"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 15:47:27"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 15:47:27"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 15:47:27"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 15:47:59"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 15:47:59"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 15:48:01"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 15:48:28"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 15:48:28"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 15:48:28"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 15:48:58"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 15:48:58"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 15:48:58"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 15:50:17"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 15:50:17"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 15:50:19"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 15:51:17"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 15:51:17"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 15:51:17"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 15:52:17"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 15:52:17"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 15:52:19"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 15:53:17"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 15:53:17"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 15:53:17"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 15:54:17"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 15:54:17"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 15:54:19"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 15:55:17"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 15:55:17"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 15:55:17"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 15:56:17"}
+{"code":"","details":"TypeError: fetch failed\n    at node:internal/deps/undici/undici:13510:13\n    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)\n    at async Object.getAccounts (D:\\admin123\\config\\database.js:216:31)\n    at async D:\\admin123\\index.js:164:22","hint":"","level":"error","message":"TypeError: fetch failed","timestamp":"2025-11-11 15:56:17"}
+{"code":"","details":"TypeError: fetch failed\n    at node:internal/deps/undici/undici:13510:13\n    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)\n    at async Object.getAccounts (D:\\admin123\\config\\database.js:216:31)\n    at async D:\\admin123\\index.js:164:22","hint":"","level":"error","message":"TypeError: fetch failed","timestamp":"2025-11-11 15:56:17"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 15:56:17"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 15:56:17"}
+{"code":"","details":"TypeError: fetch failed\n    at node:internal/deps/undici/undici:13510:13\n    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)\n    at async Object.getAccounts (D:\\admin123\\config\\database.js:216:31)\n    at async D:\\admin123\\index.js:164:22","hint":"","level":"error","message":"TypeError: fetch failed","timestamp":"2025-11-11 15:56:17"}
+{"code":"","details":"TypeError: fetch failed\n    at node:internal/deps/undici/undici:13510:13\n    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)\n    at async Object.getAccounts (D:\\admin123\\config\\database.js:216:31)\n    at async D:\\admin123\\index.js:164:22","hint":"","level":"error","message":"TypeError: fetch failed","timestamp":"2025-11-11 15:56:17"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 15:57:19"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 15:57:19"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 15:57:20"}
+{"level":"info","message":"🚀 WhatsApp Multi-Automation V2 running on port 3000","timestamp":"2025-11-11 16:00:07"}
+{"level":"info","message":"📱 Dashboard: http://localhost:3000/dashboard","timestamp":"2025-11-11 16:00:07"}
+{"level":"info","message":"🔐 Login: http://localhost:3000/login","timestamp":"2025-11-11 16:00:07"}
+{"level":"info","message":"🌍 Environment: development","timestamp":"2025-11-11 16:00:07"}
+{"level":"info","message":"Initializing WhatsApp Multi-Automation System V2...","timestamp":"2025-11-11 16:00:07"}
+{"level":"info","message":"Client connected: Ododij_zHxDELoShAAAB","timestamp":"2025-11-11 16:00:07"}
+{"level":"info","message":"Initializing 0 existing accounts...","timestamp":"2025-11-11 16:00:07"}
+{"level":"info","message":"Finished initializing existing accounts","timestamp":"2025-11-11 16:00:07"}
+{"level":"info","message":"System initialized successfully!","timestamp":"2025-11-11 16:00:07"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 16:00:15"}
+{"level":"info","message":"GET /api/accounts - ::ffff:127.0.0.1","timestamp":"2025-11-11 16:00:15"}
+{"level":"warn","message":"Unauthorized API access attempt: GET /api/accounts from ::ffff:127.0.0.1","timestamp":"2025-11-11 16:00:15"}
+{"level":"info","message":"GET /api/accounts - ::ffff:127.0.0.1","timestamp":"2025-11-11 16:00:15"}
+{"level":"warn","message":"Unauthorized API access attempt: GET /api/accounts from ::ffff:127.0.0.1","timestamp":"2025-11-11 16:00:15"}
+{"level":"info","message":"Client disconnected: Ododij_zHxDELoShAAAB","timestamp":"2025-11-11 16:00:18"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 16:00:18"}
+{"level":"warn","message":"Unauthorized API access attempt: GET /api/accounts from ::1","timestamp":"2025-11-11 16:00:18"}
+{"level":"info","message":"GET /api/messages - ::ffff:127.0.0.1","timestamp":"2025-11-11 16:00:18"}
+{"level":"info","message":"Client connected: G-fI1ysZk5XIbV75AAAD","timestamp":"2025-11-11 16:00:18"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 16:00:18"}
+{"level":"warn","message":"Unauthorized API access attempt: GET /api/accounts from ::1","timestamp":"2025-11-11 16:00:18"}
+{"level":"info","message":"Client disconnected: G-fI1ysZk5XIbV75AAAD","timestamp":"2025-11-11 16:00:31"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 16:00:31"}
+{"level":"warn","message":"Unauthorized API access attempt: GET /api/accounts from ::1","timestamp":"2025-11-11 16:00:32"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 16:00:32"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 16:00:32"}
+{"level":"warn","message":"Unauthorized API access attempt: GET /api/accounts from ::1","timestamp":"2025-11-11 16:00:32"}
+{"level":"info","message":"Client connected: zW1X5flaz5Bz2ySCAAAF","timestamp":"2025-11-11 16:00:32"}
+{"level":"info","message":"POST /api/accounts - ::1","timestamp":"2025-11-11 16:00:41"}
+{"level":"warn","message":"Unauthorized API access attempt: POST /api/accounts from ::1","timestamp":"2025-11-11 16:00:41"}
+{"level":"info","message":"POST /api/accounts - ::1","timestamp":"2025-11-11 16:00:50"}
+{"level":"warn","message":"Unauthorized API access attempt: POST /api/accounts from ::1","timestamp":"2025-11-11 16:00:50"}
+{"level":"info","message":"POST /api/accounts - ::1","timestamp":"2025-11-11 16:00:51"}
+{"level":"warn","message":"Unauthorized API access attempt: POST /api/accounts from ::1","timestamp":"2025-11-11 16:00:51"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 16:01:02"}
+{"level":"warn","message":"Unauthorized API access attempt: GET /api/accounts from ::1","timestamp":"2025-11-11 16:01:02"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 16:01:02"}
+{"level":"warn","message":"Unauthorized API access attempt: GET /api/accounts from ::1","timestamp":"2025-11-11 16:01:02"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 16:01:02"}
+{"level":"info","message":"POST /api/accounts - ::1","timestamp":"2025-11-11 16:01:07"}
+{"level":"warn","message":"Unauthorized API access attempt: POST /api/accounts from ::1","timestamp":"2025-11-11 16:01:07"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 16:01:32"}
+{"level":"warn","message":"Unauthorized API access attempt: GET /api/accounts from ::1","timestamp":"2025-11-11 16:01:32"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 16:01:32"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 16:01:32"}
+{"level":"warn","message":"Unauthorized API access attempt: GET /api/accounts from ::1","timestamp":"2025-11-11 16:01:32"}
+{"level":"info","message":"Client disconnected: zW1X5flaz5Bz2ySCAAAF","timestamp":"2025-11-11 16:01:45"}
+{"level":"info","message":"POST /api/auth/login - ::1","timestamp":"2025-11-11 16:01:50"}
+{"level":"info","message":"Successful login for user: admin from IP: ::1","timestamp":"2025-11-11 16:01:50"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 16:01:51"}
+{"level":"info","message":"Client connected: 9I9T5w2knNT-zlBNAAAH","timestamp":"2025-11-11 16:01:51"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 16:01:51"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 16:01:53"}
+{"level":"info","message":"POST /api/accounts - ::1","timestamp":"2025-11-11 16:01:57"}
+{"level":"info","message":"Account created: 9ff1fbf2-22a6-4575-8833-4bb36e9feea5","timestamp":"2025-11-11 16:01:58"}
+{"level":"info","message":"Account created: 9ff1fbf2-22a6-4575-8833-4bb36e9feea5 (aaa) in 712ms","timestamp":"2025-11-11 16:01:58"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 16:01:58"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 16:01:59"}
+{"level":"info","message":"QR code generated for account 9ff1fbf2-22a6-4575-8833-4bb36e9feea5","timestamp":"2025-11-11 16:02:09"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 16:02:21"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 16:02:21"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 16:02:22"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 16:02:51"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 16:02:51"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 16:02:51"}
+{"level":"info","message":"QR code generated for account 9ff1fbf2-22a6-4575-8833-4bb36e9feea5","timestamp":"2025-11-11 16:03:09"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 16:03:21"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 16:03:21"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 16:03:22"}
+{"level":"info","message":"QR code generated for account 9ff1fbf2-22a6-4575-8833-4bb36e9feea5","timestamp":"2025-11-11 16:03:28"}
+{"level":"info","message":"QR code generated for account 9ff1fbf2-22a6-4575-8833-4bb36e9feea5","timestamp":"2025-11-11 16:03:49"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 16:03:51"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 16:03:51"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 16:03:52"}
+{"level":"info","message":"QR code generated for account 9ff1fbf2-22a6-4575-8833-4bb36e9feea5","timestamp":"2025-11-11 16:04:09"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 16:04:21"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 16:04:21"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 16:04:22"}
+{"level":"info","message":"QR code generated for account 9ff1fbf2-22a6-4575-8833-4bb36e9feea5","timestamp":"2025-11-11 16:04:29"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 16:04:51"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 16:04:51"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 16:04:52"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 16:05:21"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 16:05:21"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 16:05:21"}
+{"level":"info","message":"QR code generated for account 9ff1fbf2-22a6-4575-8833-4bb36e9feea5","timestamp":"2025-11-11 16:05:41"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 16:05:51"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 16:05:51"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 16:05:52"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 16:06:21"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 16:06:21"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 16:06:21"}
+{"level":"info","message":"QR code generated for account 9ff1fbf2-22a6-4575-8833-4bb36e9feea5","timestamp":"2025-11-11 16:06:40"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 16:06:51"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 16:06:51"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 16:06:52"}
+{"level":"info","message":"QR code generated for account 9ff1fbf2-22a6-4575-8833-4bb36e9feea5","timestamp":"2025-11-11 16:07:00"}
+{"level":"info","message":"🚀 WhatsApp Multi-Automation V2 running on port 3000","timestamp":"2025-11-11 16:07:22"}
+{"level":"info","message":"📱 Dashboard: http://localhost:3000/dashboard","timestamp":"2025-11-11 16:07:22"}
+{"level":"info","message":"🔐 Login: http://localhost:3000/login","timestamp":"2025-11-11 16:07:22"}
+{"level":"info","message":"🌍 Environment: development","timestamp":"2025-11-11 16:07:22"}
+{"level":"info","message":"Initializing WhatsApp Multi-Automation System V2...","timestamp":"2025-11-11 16:07:22"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 16:07:22"}
+{"level":"warn","message":"Unauthorized API access attempt: GET /api/accounts from ::1","timestamp":"2025-11-11 16:07:22"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 16:07:22"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 16:07:22"}
+{"level":"warn","message":"Unauthorized API access attempt: GET /api/accounts from ::1","timestamp":"2025-11-11 16:07:22"}
+{"level":"info","message":"Initializing 1 existing accounts...","timestamp":"2025-11-11 16:07:22"}
+{"level":"info","message":"Reconnected to existing account: aaa (9ff1fbf2-22a6-4575-8833-4bb36e9feea5)","timestamp":"2025-11-11 16:07:28"}
+{"level":"info","message":"Finished initializing existing accounts","timestamp":"2025-11-11 16:07:28"}
+{"level":"info","message":"System initialized successfully!","timestamp":"2025-11-11 16:07:28"}
+{"level":"info","message":"QR code generated for account 9ff1fbf2-22a6-4575-8833-4bb36e9feea5","timestamp":"2025-11-11 16:07:29"}
+{"level":"info","message":"GET /login - ::ffff:127.0.0.1","timestamp":"2025-11-11 16:07:38"}
+{"level":"info","message":"POST /api/auth/login - ::ffff:127.0.0.1","timestamp":"2025-11-11 16:07:42"}
+{"level":"warn","message":"Failed login attempt for username: admin from IP: ::ffff:127.0.0.1","timestamp":"2025-11-11 16:07:43"}
+{"level":"info","message":"POST /api/auth/login - ::ffff:127.0.0.1","timestamp":"2025-11-11 16:07:47"}
+{"level":"info","message":"Successful login for user: admin from IP: ::ffff:127.0.0.1","timestamp":"2025-11-11 16:07:48"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 16:07:49"}
+{"level":"info","message":"GET /api/messages - ::ffff:127.0.0.1","timestamp":"2025-11-11 16:07:49"}
+{"level":"info","message":"Client connected: UeRDY6mi4EUmCiyFAAAB","timestamp":"2025-11-11 16:07:49"}
+{"level":"info","message":"GET /api/accounts - ::ffff:127.0.0.1","timestamp":"2025-11-11 16:07:49"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 16:08:19"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 16:08:19"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 16:08:19"}
+{"level":"info","message":"QR code generated for account 9ff1fbf2-22a6-4575-8833-4bb36e9feea5","timestamp":"2025-11-11 16:08:28"}
+{"level":"info","message":"QR code generated for account 9ff1fbf2-22a6-4575-8833-4bb36e9feea5","timestamp":"2025-11-11 16:08:48"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 16:08:49"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 16:08:50"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 16:08:50"}
+{"level":"info","message":"QR code generated for account 9ff1fbf2-22a6-4575-8833-4bb36e9feea5","timestamp":"2025-11-11 16:09:08"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 16:09:19"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 16:09:20"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 16:09:20"}
+{"level":"info","message":"QR code generated for account 9ff1fbf2-22a6-4575-8833-4bb36e9feea5","timestamp":"2025-11-11 16:09:28"}
+{"level":"info","message":"QR code generated for account 9ff1fbf2-22a6-4575-8833-4bb36e9feea5","timestamp":"2025-11-11 16:09:48"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 16:09:50"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 16:09:50"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 16:09:50"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 16:10:19"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 16:10:19"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 16:10:19"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 16:10:49"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 16:10:50"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 16:10:50"}
+{"level":"info","message":"QR code generated for account 9ff1fbf2-22a6-4575-8833-4bb36e9feea5","timestamp":"2025-11-11 16:10:59"}
+{"level":"info","message":"QR code generated for account 9ff1fbf2-22a6-4575-8833-4bb36e9feea5","timestamp":"2025-11-11 16:12:00"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 16:12:17"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 16:12:17"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 16:12:18"}
+{"level":"info","message":"QR code generated for account 9ff1fbf2-22a6-4575-8833-4bb36e9feea5","timestamp":"2025-11-11 16:12:19"}
+{"level":"info","message":"QR code generated for account 9ff1fbf2-22a6-4575-8833-4bb36e9feea5","timestamp":"2025-11-11 16:12:39"}
+{"level":"info","message":"QR code generated for account 9ff1fbf2-22a6-4575-8833-4bb36e9feea5","timestamp":"2025-11-11 16:12:59"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 16:13:17"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 16:13:17"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 16:13:18"}
+{"level":"info","message":"QR code generated for account 9ff1fbf2-22a6-4575-8833-4bb36e9feea5","timestamp":"2025-11-11 16:13:19"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 16:14:17"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 16:14:17"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 16:14:20"}
+{"level":"info","message":"QR code generated for account 9ff1fbf2-22a6-4575-8833-4bb36e9feea5","timestamp":"2025-11-11 16:14:31"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 16:15:17"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 16:15:17"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 16:15:18"}
+{"level":"info","message":"QR code generated for account 9ff1fbf2-22a6-4575-8833-4bb36e9feea5","timestamp":"2025-11-11 16:15:31"}
+{"level":"info","message":"QR code generated for account 9ff1fbf2-22a6-4575-8833-4bb36e9feea5","timestamp":"2025-11-11 16:15:51"}
+{"level":"info","message":"QR code generated for account 9ff1fbf2-22a6-4575-8833-4bb36e9feea5","timestamp":"2025-11-11 16:16:12"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 16:16:18"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 16:16:18"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 16:16:18"}
+{"level":"info","message":"QR code generated for account 9ff1fbf2-22a6-4575-8833-4bb36e9feea5","timestamp":"2025-11-11 16:16:31"}
+{"level":"info","message":"QR code generated for account 9ff1fbf2-22a6-4575-8833-4bb36e9feea5","timestamp":"2025-11-11 16:16:51"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 16:17:17"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 16:17:17"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 16:17:18"}
+{"level":"info","message":"QR code generated for account 9ff1fbf2-22a6-4575-8833-4bb36e9feea5","timestamp":"2025-11-11 16:18:03"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 16:18:17"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 16:18:17"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 16:18:18"}
+{"level":"info","message":"QR code generated for account 9ff1fbf2-22a6-4575-8833-4bb36e9feea5","timestamp":"2025-11-11 16:19:02"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 16:19:17"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 16:19:17"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 16:19:18"}
+{"level":"info","message":"QR code generated for account 9ff1fbf2-22a6-4575-8833-4bb36e9feea5","timestamp":"2025-11-11 16:19:21"}
+{"level":"info","message":"QR code generated for account 9ff1fbf2-22a6-4575-8833-4bb36e9feea5","timestamp":"2025-11-11 16:19:42"}
+{"level":"info","message":"QR code generated for account 9ff1fbf2-22a6-4575-8833-4bb36e9feea5","timestamp":"2025-11-11 16:20:02"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 16:20:05"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 16:20:05"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 16:20:05"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 16:20:20"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 16:20:20"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 16:20:20"}
+{"level":"info","message":"QR code generated for account 9ff1fbf2-22a6-4575-8833-4bb36e9feea5","timestamp":"2025-11-11 16:20:22"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 16:20:49"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 16:20:49"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 16:20:50"}
+{"level":"info","message":"QR code generated for account 9ff1fbf2-22a6-4575-8833-4bb36e9feea5","timestamp":"2025-11-11 16:21:35"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 16:22:17"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 16:22:17"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 16:22:19"}
+{"level":"info","message":"Client disconnected: UeRDY6mi4EUmCiyFAAAB","timestamp":"2025-11-11 16:22:22"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 16:22:22"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 16:22:22"}
+{"level":"info","message":"Client connected: 7UoLOqLv5-haQC0NAAAD","timestamp":"2025-11-11 16:22:22"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 16:22:22"}
+{"level":"info","message":"QR code generated for account 9ff1fbf2-22a6-4575-8833-4bb36e9feea5","timestamp":"2025-11-11 16:22:35"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 16:22:52"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 16:22:52"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 16:22:52"}
+{"level":"info","message":"QR code generated for account 9ff1fbf2-22a6-4575-8833-4bb36e9feea5","timestamp":"2025-11-11 16:22:55"}
+{"level":"info","message":"QR code generated for account 9ff1fbf2-22a6-4575-8833-4bb36e9feea5","timestamp":"2025-11-11 16:23:15"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 16:23:22"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 16:23:22"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 16:23:22"}
+{"level":"info","message":"QR code generated for account 9ff1fbf2-22a6-4575-8833-4bb36e9feea5","timestamp":"2025-11-11 16:23:35"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 16:23:52"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 16:23:52"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 16:23:53"}
+{"level":"info","message":"QR code generated for account 9ff1fbf2-22a6-4575-8833-4bb36e9feea5","timestamp":"2025-11-11 16:23:55"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 16:24:22"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 16:24:22"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 16:24:23"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 16:24:52"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 16:24:52"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 16:24:52"}
+{"level":"info","message":"QR code generated for account 9ff1fbf2-22a6-4575-8833-4bb36e9feea5","timestamp":"2025-11-11 16:25:06"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 16:25:22"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 16:25:22"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 16:25:22"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 16:25:52"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 16:25:52"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 16:25:52"}
+{"level":"info","message":"QR code generated for account 9ff1fbf2-22a6-4575-8833-4bb36e9feea5","timestamp":"2025-11-11 16:26:07"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 16:26:22"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 16:26:22"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 16:26:22"}
+{"level":"info","message":"QR code generated for account 9ff1fbf2-22a6-4575-8833-4bb36e9feea5","timestamp":"2025-11-11 16:26:26"}
+{"level":"info","message":"QR code generated for account 9ff1fbf2-22a6-4575-8833-4bb36e9feea5","timestamp":"2025-11-11 16:26:46"}
+{"level":"info","message":"🚀 WhatsApp Multi-Automation V2 running on port 3000","timestamp":"2025-11-11 16:26:54"}
+{"level":"info","message":"📱 Dashboard: http://localhost:3000/dashboard","timestamp":"2025-11-11 16:26:54"}
+{"level":"info","message":"🔐 Login: http://localhost:3000/login","timestamp":"2025-11-11 16:26:54"}
+{"level":"info","message":"🌍 Environment: development","timestamp":"2025-11-11 16:26:54"}
+{"level":"info","message":"Initializing WhatsApp Multi-Automation System V2...","timestamp":"2025-11-11 16:26:54"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 16:26:54"}
+{"level":"warn","message":"Unauthorized API access attempt: GET /api/accounts from ::1","timestamp":"2025-11-11 16:26:54"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 16:26:54"}
+{"level":"info","message":"Client connected: YheaKnRzl5okapjhAAAB","timestamp":"2025-11-11 16:26:54"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 16:26:54"}
+{"level":"warn","message":"Unauthorized API access attempt: GET /api/accounts from ::1","timestamp":"2025-11-11 16:26:54"}
+{"level":"info","message":"Initializing 1 existing accounts...","timestamp":"2025-11-11 16:26:54"}
+{"level":"info","message":"Reconnected to existing account: aaa (9ff1fbf2-22a6-4575-8833-4bb36e9feea5)","timestamp":"2025-11-11 16:27:00"}
+{"level":"info","message":"Finished initializing existing accounts","timestamp":"2025-11-11 16:27:00"}
+{"level":"info","message":"System initialized successfully!","timestamp":"2025-11-11 16:27:00"}
+{"level":"info","message":"QR code generated for account 9ff1fbf2-22a6-4575-8833-4bb36e9feea5","timestamp":"2025-11-11 16:27:01"}
+{"level":"info","message":"Client disconnected: YheaKnRzl5okapjhAAAB","timestamp":"2025-11-11 16:27:02"}
+{"level":"info","message":"POST /api/auth/login - ::ffff:127.0.0.1","timestamp":"2025-11-11 16:27:08"}
+{"level":"info","message":"Successful login for user: admin from IP: ::ffff:127.0.0.1","timestamp":"2025-11-11 16:27:08"}
+{"level":"info","message":"GET /api/accounts - ::ffff:127.0.0.1","timestamp":"2025-11-11 16:27:09"}
+{"level":"info","message":"Client connected: ztCOnA57gPibvnWkAAAD","timestamp":"2025-11-11 16:27:09"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 16:27:09"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 16:27:09"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 16:27:39"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 16:27:39"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 16:27:39"}
+{"level":"info","message":"QR code generated for account 9ff1fbf2-22a6-4575-8833-4bb36e9feea5","timestamp":"2025-11-11 16:28:01"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 16:28:09"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 16:28:09"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 16:28:10"}
+{"level":"info","message":"QR code generated for account 9ff1fbf2-22a6-4575-8833-4bb36e9feea5","timestamp":"2025-11-11 16:28:20"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 16:28:40"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 16:28:40"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 16:28:40"}
+{"level":"info","message":"QR code generated for account 9ff1fbf2-22a6-4575-8833-4bb36e9feea5","timestamp":"2025-11-11 16:28:40"}
+{"level":"info","message":"QR code generated for account 9ff1fbf2-22a6-4575-8833-4bb36e9feea5","timestamp":"2025-11-11 16:29:00"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 16:29:10"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 16:29:10"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 16:29:10"}
+{"level":"info","message":"QR code generated for account 9ff1fbf2-22a6-4575-8833-4bb36e9feea5","timestamp":"2025-11-11 16:29:20"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 16:29:39"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 16:29:40"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 16:29:40"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 16:30:09"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 16:30:09"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 16:30:09"}
+{"level":"info","message":"🚀 WhatsApp Multi-Automation V2 running on port 3000","timestamp":"2025-11-11 16:30:38"}
+{"level":"info","message":"📱 Dashboard: http://localhost:3000/dashboard","timestamp":"2025-11-11 16:30:38"}
+{"level":"info","message":"🔐 Login: http://localhost:3000/login","timestamp":"2025-11-11 16:30:38"}
+{"level":"info","message":"🌍 Environment: development","timestamp":"2025-11-11 16:30:38"}
+{"level":"info","message":"Initializing WhatsApp Multi-Automation System V2...","timestamp":"2025-11-11 16:30:38"}
+{"level":"info","message":"Initializing 1 existing accounts...","timestamp":"2025-11-11 16:30:39"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 16:30:41"}
+{"level":"warn","message":"Unauthorized API access attempt: GET /api/accounts from ::1","timestamp":"2025-11-11 16:30:41"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 16:30:41"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 16:30:41"}
+{"level":"warn","message":"Unauthorized API access attempt: GET /api/accounts from ::1","timestamp":"2025-11-11 16:30:41"}
+{"level":"info","message":"Reconnected to existing account: aaa (9ff1fbf2-22a6-4575-8833-4bb36e9feea5)","timestamp":"2025-11-11 16:30:46"}
+{"level":"info","message":"Finished initializing existing accounts","timestamp":"2025-11-11 16:30:46"}
+{"level":"info","message":"System initialized successfully!","timestamp":"2025-11-11 16:30:46"}
+{"level":"info","message":"QR code generated for account 9ff1fbf2-22a6-4575-8833-4bb36e9feea5","timestamp":"2025-11-11 16:30:47"}
+{"level":"info","message":"GET /login - ::1","timestamp":"2025-11-11 16:30:47"}
+{"level":"info","message":"POST /api/auth/login - ::1","timestamp":"2025-11-11 16:30:54"}
+{"level":"info","message":"Successful login for user: admin from IP: ::1","timestamp":"2025-11-11 16:30:55"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 16:30:56"}
+{"level":"info","message":"Client connected: LZkzFT8wSEAn0XfmAAAB","timestamp":"2025-11-11 16:30:56"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 16:30:56"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 16:30:56"}
+{"level":"info","message":"GET /api/accounts/9ff1fbf2-22a6-4575-8833-4bb36e9feea5/qr - ::1","timestamp":"2025-11-11 16:30:59"}
+{"level":"info","message":"WhatsApp client authenticated for account 9ff1fbf2-22a6-4575-8833-4bb36e9feea5","timestamp":"2025-11-11 16:31:13"}
+{"level":"info","message":"WhatsApp client ready for account 9ff1fbf2-22a6-4575-8833-4bb36e9feea5 (918005780278)","timestamp":"2025-11-11 16:31:15"}
+{"level":"warn","message":"Retrying batch insert without unknown column: queued_at","timestamp":"2025-11-11 16:31:18"}
+{"level":"info","message":"Successfully flushed 2 messages to database","timestamp":"2025-11-11 16:31:18"}
+{"level":"info","message":"Client disconnected: LZkzFT8wSEAn0XfmAAAB","timestamp":"2025-11-11 16:31:22"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 16:31:22"}
+{"level":"info","message":"Client connected: XL-YhrNVevNSm1a-AAAD","timestamp":"2025-11-11 16:31:22"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 16:31:22"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 16:31:23"}
+{"level":"info","message":"Client disconnected: XL-YhrNVevNSm1a-AAAD","timestamp":"2025-11-11 16:31:25"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 16:31:25"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 16:31:25"}
+{"level":"info","message":"Client connected: owWcWRD6XhmdPvtzAAAF","timestamp":"2025-11-11 16:31:25"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 16:31:25"}
+{"level":"info","message":"GET /api/accounts/9ff1fbf2-22a6-4575-8833-4bb36e9feea5/qr - ::1","timestamp":"2025-11-11 16:31:31"}
+{"level":"info","message":"POST /api/messages - ::1","timestamp":"2025-11-11 16:31:51"}
+{"level":"info","message":"POST /api/messages - ::1","timestamp":"2025-11-11 16:31:52"}
+{"level":"info","message":"POST /api/messages - ::1","timestamp":"2025-11-11 16:31:54"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 16:31:55"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 16:31:55"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 16:31:55"}
+{"level":"info","message":"POST /api/messages - ::1","timestamp":"2025-11-11 16:31:56"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 16:32:26"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 16:32:26"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 16:32:27"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 16:32:56"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 16:32:56"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 16:32:56"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 16:33:25"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 16:33:25"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 16:33:25"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 16:33:55"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 16:33:56"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 16:33:56"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 16:34:26"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 16:34:26"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 16:34:26"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 16:35:16"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 16:35:16"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 16:35:17"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 16:36:17"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 16:36:17"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 16:36:18"}
+{"level":"info","message":"🚀 WhatsApp Multi-Automation V2 running on port 3000","timestamp":"2025-11-11 16:36:27"}
+{"level":"info","message":"📱 Dashboard: http://localhost:3000/dashboard","timestamp":"2025-11-11 16:36:27"}
+{"level":"info","message":"🔐 Login: http://localhost:3000/login","timestamp":"2025-11-11 16:36:27"}
+{"level":"info","message":"🌍 Environment: development","timestamp":"2025-11-11 16:36:27"}
+{"level":"info","message":"Initializing WhatsApp Multi-Automation System V2...","timestamp":"2025-11-11 16:36:27"}
+{"level":"info","message":"Client connected: lzzcU_zN-RSqFnpoAAAB","timestamp":"2025-11-11 16:36:27"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 16:36:27"}
+{"level":"warn","message":"Unauthorized API access attempt: GET /api/accounts from ::1","timestamp":"2025-11-11 16:36:27"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 16:36:27"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 16:36:27"}
+{"level":"warn","message":"Unauthorized API access attempt: GET /api/accounts from ::1","timestamp":"2025-11-11 16:36:27"}
+{"level":"info","message":"Initializing 1 existing accounts...","timestamp":"2025-11-11 16:36:28"}
+{"level":"info","message":"Client disconnected: lzzcU_zN-RSqFnpoAAAB","timestamp":"2025-11-11 16:36:29"}
+{"level":"info","message":"GET /login - ::1","timestamp":"2025-11-11 16:36:33"}
+{"level":"info","message":"Reconnected to existing account: aaa (9ff1fbf2-22a6-4575-8833-4bb36e9feea5)","timestamp":"2025-11-11 16:36:35"}
+{"level":"info","message":"Finished initializing existing accounts","timestamp":"2025-11-11 16:36:35"}
+{"level":"info","message":"System initialized successfully!","timestamp":"2025-11-11 16:36:35"}
+{"level":"info","message":"WhatsApp client authenticated for account 9ff1fbf2-22a6-4575-8833-4bb36e9feea5","timestamp":"2025-11-11 16:36:36"}
+{"level":"info","message":"WhatsApp client ready for account 9ff1fbf2-22a6-4575-8833-4bb36e9feea5 (918005780278)","timestamp":"2025-11-11 16:36:38"}
+{"level":"info","message":"POST /api/auth/login - ::1","timestamp":"2025-11-11 16:36:38"}
+{"level":"info","message":"Successful login for user: admin from IP: ::1","timestamp":"2025-11-11 16:36:38"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 16:36:40"}
+{"level":"info","message":"Client connected: lZe-AcfmU47gUhBcAAAD","timestamp":"2025-11-11 16:36:40"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 16:36:40"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 16:36:40"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 16:37:10"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 16:37:10"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 16:37:11"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 16:37:40"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 16:37:40"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 16:37:40"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 16:38:10"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 16:38:10"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 16:38:11"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 16:38:41"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 16:38:41"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 16:38:41"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 16:39:11"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 16:39:11"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 16:39:11"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 16:39:41"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 16:39:41"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 16:39:41"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 16:40:17"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 16:40:17"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 16:40:18"}
+{"level":"warn","message":"Retrying batch insert without unknown column: queued_at","timestamp":"2025-11-11 16:41:07"}
+{"level":"info","message":"Successfully flushed 1 messages to database","timestamp":"2025-11-11 16:41:08"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 16:41:17"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 16:41:17"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 16:41:18"}
+{"level":"info","message":"🚀 WhatsApp Multi-Automation V2 running on port 3000","timestamp":"2025-11-11 16:41:51"}
+{"level":"info","message":"📱 Dashboard: http://localhost:3000/dashboard","timestamp":"2025-11-11 16:41:51"}
+{"level":"info","message":"🔐 Login: http://localhost:3000/login","timestamp":"2025-11-11 16:41:51"}
+{"level":"info","message":"🌍 Environment: development","timestamp":"2025-11-11 16:41:51"}
+{"level":"info","message":"Initializing WhatsApp Multi-Automation System V2...","timestamp":"2025-11-11 16:41:51"}
+{"level":"info","message":"Client connected: ck4eTNvgmjuqf5CJAAAB","timestamp":"2025-11-11 16:41:52"}
+{"level":"info","message":"Initializing 1 existing accounts...","timestamp":"2025-11-11 16:41:52"}
+{"level":"info","message":"GET /api/accounts - ::ffff:127.0.0.1","timestamp":"2025-11-11 16:41:54"}
+{"level":"warn","message":"Unauthorized API access attempt: GET /api/accounts from ::ffff:127.0.0.1","timestamp":"2025-11-11 16:41:54"}
+{"level":"info","message":"GET /api/messages - ::ffff:127.0.0.1","timestamp":"2025-11-11 16:41:54"}
+{"level":"info","message":"GET /api/accounts - ::ffff:127.0.0.1","timestamp":"2025-11-11 16:41:54"}
+{"level":"warn","message":"Unauthorized API access attempt: GET /api/accounts from ::ffff:127.0.0.1","timestamp":"2025-11-11 16:41:54"}
+{"level":"info","message":"Client disconnected: ck4eTNvgmjuqf5CJAAAB","timestamp":"2025-11-11 16:41:56"}
+{"level":"info","message":"GET /login - ::ffff:127.0.0.1","timestamp":"2025-11-11 16:41:57"}
+{"level":"info","message":"Reconnected to existing account: aaa (9ff1fbf2-22a6-4575-8833-4bb36e9feea5)","timestamp":"2025-11-11 16:41:59"}
+{"level":"info","message":"Finished initializing existing accounts","timestamp":"2025-11-11 16:41:59"}
+{"level":"info","message":"System initialized successfully!","timestamp":"2025-11-11 16:41:59"}
+{"level":"info","message":"WhatsApp client authenticated for account 9ff1fbf2-22a6-4575-8833-4bb36e9feea5","timestamp":"2025-11-11 16:41:59"}
+{"level":"info","message":"WhatsApp client ready for account 9ff1fbf2-22a6-4575-8833-4bb36e9feea5 (918005780278)","timestamp":"2025-11-11 16:42:02"}
+{"level":"info","message":"POST /api/auth/login - ::1","timestamp":"2025-11-11 16:42:06"}
+{"level":"info","message":"Successful login for user: admin from IP: ::1","timestamp":"2025-11-11 16:42:07"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 16:42:08"}
+{"level":"info","message":"Client connected: Pr-AadFBB-XZUIRZAAAD","timestamp":"2025-11-11 16:42:08"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 16:42:08"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 16:42:08"}
+{"level":"info","message":"GET /api/accounts/9ff1fbf2-22a6-4575-8833-4bb36e9feea5/webhooks - ::1","timestamp":"2025-11-11 16:42:13"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 16:42:38"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 16:42:38"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 16:42:38"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 16:43:08"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 16:43:08"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 16:43:09"}
+{"level":"info","message":"POST /api/accounts/9ff1fbf2-22a6-4575-8833-4bb36e9feea5/webhooks - ::1","timestamp":"2025-11-11 16:43:22"}
+{"level":"info","message":"Webhook created: ab944b2e-c267-4913-8bed-b155b0579fb2 for account 9ff1fbf2-22a6-4575-8833-4bb36e9feea5","timestamp":"2025-11-11 16:43:22"}
+{"level":"info","message":"GET /api/accounts/9ff1fbf2-22a6-4575-8833-4bb36e9feea5/webhooks - ::1","timestamp":"2025-11-11 16:43:22"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 16:43:39"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 16:43:39"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 16:43:39"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 16:44:09"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 16:44:09"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 16:44:10"}
+{"level":"warn","message":"Retrying batch insert without unknown column: queued_at","timestamp":"2025-11-11 16:44:11"}
+{"level":"info","message":"Successfully flushed 1 messages to database","timestamp":"2025-11-11 16:44:12"}
+{"level":"warn","message":"Retrying batch insert without unknown column: queued_at","timestamp":"2025-11-11 16:44:16"}
+{"level":"info","message":"Successfully flushed 1 messages to database","timestamp":"2025-11-11 16:44:17"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 16:44:39"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 16:44:39"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 16:44:39"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 16:45:08"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 16:45:08"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 16:45:08"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 16:46:03"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 16:46:03"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 16:46:04"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 16:46:08"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 16:46:08"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 16:46:08"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 16:46:38"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 16:46:38"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 16:46:38"}
+{"level":"info","message":"POST /api/send - ::1","timestamp":"2025-11-11 16:46:43"}
+{"level":"info","message":"POST /api/send - ::1","timestamp":"2025-11-11 16:46:45"}
+{"level":"info","message":"POST /api/send - ::1","timestamp":"2025-11-11 16:46:47"}
+{"level":"info","message":"POST /api/send - ::1","timestamp":"2025-11-11 16:46:48"}
+{"level":"info","message":"POST /api/send - ::1","timestamp":"2025-11-11 16:46:49"}
+{"level":"info","message":"POST /api/send - ::1","timestamp":"2025-11-11 16:46:56"}
+{"level":"info","message":"POST /api/send - ::1","timestamp":"2025-11-11 16:46:57"}
+{"level":"info","message":"POST /api/send - ::1","timestamp":"2025-11-11 16:46:57"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 16:47:08"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 16:47:08"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 16:47:09"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 16:47:38"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 16:47:38"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 16:47:38"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 16:48:17"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 16:48:17"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 16:48:19"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 16:49:18"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 16:49:18"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 16:49:18"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 16:50:18"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 16:50:18"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 16:50:18"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 16:50:40"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 16:50:40"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 16:50:40"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 16:51:09"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 16:51:09"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 16:51:09"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 16:51:38"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 16:51:38"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 16:51:39"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 16:52:18"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 16:52:18"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 16:52:18"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 16:53:17"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 16:53:18"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 16:53:19"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 16:54:18"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 16:54:18"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 16:54:18"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 16:55:17"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 16:55:17"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 16:55:18"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 16:56:17"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 16:56:17"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 16:56:17"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 16:57:17"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 16:57:17"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 16:57:18"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 16:57:38"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 16:57:38"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 16:57:38"}
+{"level":"info","message":"Client disconnected: Pr-AadFBB-XZUIRZAAAD","timestamp":"2025-11-11 16:57:46"}
+{"level":"info","message":"GET /loginapi/health - ::1","timestamp":"2025-11-11 16:57:49"}
+{"level":"info","message":"GET /login/api/health - ::1","timestamp":"2025-11-11 16:57:59"}
+{"level":"info","message":"GET /login/api/healthz - ::1","timestamp":"2025-11-11 16:58:05"}
+{"level":"error","message":"Error downloading media for message false_status@broadcast_AC3BB53EE6870367775521F6A08872BB_919460466753@c.us: Cannot read properties of undefined (reading 'mimetype')","stack":"TypeError: Cannot read properties of undefined (reading 'mimetype')\n    at WhatsAppManager.handleIncomingMessage (D:\\admin123\\utils\\whatsappManager.js:250:29)\n    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)\n    at async Client.<anonymous> (D:\\admin123\\utils\\whatsappManager.js:200:9)","timestamp":"2025-11-11 17:00:37"}
+{"level":"warn","message":"Retrying batch insert without unknown column: queued_at","timestamp":"2025-11-11 17:00:38"}
+{"level":"info","message":"Successfully flushed 1 messages to database","timestamp":"2025-11-11 17:00:38"}
+{"level":"warn","message":"Retrying webhook ab944b2e-c267-4913-8bed-b155b0579fb2 (attempt 1/2)","timestamp":"2025-11-11 17:00:39"}
+{"level":"warn","message":"Retrying webhook ab944b2e-c267-4913-8bed-b155b0579fb2 (attempt 2/2)","timestamp":"2025-11-11 17:00:40"}
+{"level":"warn","message":"Retrying batch insert without unknown column: queued_at","timestamp":"2025-11-11 17:00:43"}
+{"level":"info","message":"Successfully flushed 2 messages to database","timestamp":"2025-11-11 17:00:43"}
+{"level":"warn","message":"Retrying batch insert without unknown column: queued_at","timestamp":"2025-11-11 17:00:48"}
+{"level":"info","message":"Successfully flushed 2 messages to database","timestamp":"2025-11-11 17:00:48"}
+{"level":"info","message":"GET /login/api/health - ::1","timestamp":"2025-11-11 17:00:52"}
+{"level":"info","message":"🚀 WhatsApp Multi-Automation V2 running on port 3000","timestamp":"2025-11-11 17:04:13"}
+{"level":"info","message":"📱 Dashboard: http://localhost:3000/dashboard","timestamp":"2025-11-11 17:04:13"}
+{"level":"info","message":"🔐 Login: http://localhost:3000/login","timestamp":"2025-11-11 17:04:13"}
+{"level":"info","message":"🌍 Environment: development","timestamp":"2025-11-11 17:04:13"}
+{"level":"info","message":"Initializing WhatsApp Multi-Automation System V2...","timestamp":"2025-11-11 17:04:13"}
+{"level":"info","message":"Initializing 1 existing accounts...","timestamp":"2025-11-11 17:04:15"}
+{"level":"info","message":"GET /login - ::1","timestamp":"2025-11-11 17:04:18"}
+{"level":"info","message":"Reconnected to existing account: aaa (9ff1fbf2-22a6-4575-8833-4bb36e9feea5)","timestamp":"2025-11-11 17:04:20"}
+{"level":"info","message":"Finished initializing existing accounts","timestamp":"2025-11-11 17:04:20"}
+{"level":"info","message":"System initialized successfully!","timestamp":"2025-11-11 17:04:20"}
+{"level":"info","message":"WhatsApp client authenticated for account 9ff1fbf2-22a6-4575-8833-4bb36e9feea5","timestamp":"2025-11-11 17:04:21"}
+{"level":"info","message":"WhatsApp client ready for account 9ff1fbf2-22a6-4575-8833-4bb36e9feea5 (918005780278)","timestamp":"2025-11-11 17:04:22"}
+{"level":"info","message":"POST /api/auth/login - ::1","timestamp":"2025-11-11 17:04:24"}
+{"level":"info","message":"Successful login for user: admin from IP: ::1","timestamp":"2025-11-11 17:04:24"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 17:04:25"}
+{"level":"info","message":"Client connected: ssFlz0sx0YniESmnAAAB","timestamp":"2025-11-11 17:04:25"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 17:04:25"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 17:04:25"}
+{"level":"info","message":"POST /api/send - ::1","timestamp":"2025-11-11 17:04:41"}
+{"level":"info","message":"POST /api/send - ::1","timestamp":"2025-11-11 17:04:47"}
+{"level":"info","message":"POST /api/send - ::1","timestamp":"2025-11-11 17:04:48"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 17:04:55"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 17:04:56"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 17:04:56"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 17:05:25"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 17:05:25"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 17:05:26"}
+{"level":"info","message":"POST /api/send - ::1","timestamp":"2025-11-11 17:05:47"}
+{"level":"info","message":"POST /api/send - ::1","timestamp":"2025-11-11 17:05:49"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 17:05:55"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 17:05:55"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 17:05:55"}
+{"level":"info","message":"POST /api/send - ::1","timestamp":"2025-11-11 17:06:10"}
+{"level":"info","message":"POST /api/send - ::1","timestamp":"2025-11-11 17:06:12"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 17:06:25"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 17:06:25"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 17:06:25"}
+{"level":"info","message":"🚀 WhatsApp Multi-Automation V2 running on port 3000","timestamp":"2025-11-11 17:06:59"}
+{"level":"info","message":"📱 Dashboard: http://localhost:3000/dashboard","timestamp":"2025-11-11 17:06:59"}
+{"level":"info","message":"🔐 Login: http://localhost:3000/login","timestamp":"2025-11-11 17:06:59"}
+{"level":"info","message":"🌍 Environment: development","timestamp":"2025-11-11 17:06:59"}
+{"level":"info","message":"Initializing WhatsApp Multi-Automation System V2...","timestamp":"2025-11-11 17:06:59"}
+{"level":"info","message":"Client connected: NhqB1yiicH17IMR5AAAB","timestamp":"2025-11-11 17:06:59"}
+{"level":"info","message":"Initializing 1 existing accounts...","timestamp":"2025-11-11 17:07:00"}
+{"level":"info","message":"GET /login - ::ffff:127.0.0.1","timestamp":"2025-11-11 17:07:01"}
+{"level":"info","message":"Client disconnected: NhqB1yiicH17IMR5AAAB","timestamp":"2025-11-11 17:07:03"}
+{"level":"info","message":"Reconnected to existing account: aaa (9ff1fbf2-22a6-4575-8833-4bb36e9feea5)","timestamp":"2025-11-11 17:07:08"}
+{"level":"info","message":"Finished initializing existing accounts","timestamp":"2025-11-11 17:07:08"}
+{"level":"info","message":"System initialized successfully!","timestamp":"2025-11-11 17:07:08"}
+{"level":"info","message":"WhatsApp client authenticated for account 9ff1fbf2-22a6-4575-8833-4bb36e9feea5","timestamp":"2025-11-11 17:07:08"}
+{"level":"info","message":"POST /api/auth/login - ::1","timestamp":"2025-11-11 17:07:09"}
+{"level":"info","message":"Successful login for user: admin from IP: ::1","timestamp":"2025-11-11 17:07:10"}
+{"level":"info","message":"WhatsApp client ready for account 9ff1fbf2-22a6-4575-8833-4bb36e9feea5 (918005780278)","timestamp":"2025-11-11 17:07:10"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 17:07:11"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 17:07:11"}
+{"level":"info","message":"Client connected: -45er3tdkLvqX_erAAAD","timestamp":"2025-11-11 17:07:11"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 17:07:11"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 17:07:41"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 17:07:41"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 17:07:41"}
+{"level":"info","message":"POST /api/send - ::1","timestamp":"2025-11-11 17:07:46"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 17:07:46"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 17:07:46"}
+{"level":"warn","message":"Retrying batch insert without unknown column: queued_at","timestamp":"2025-11-11 17:07:49"}
+{"level":"info","message":"Successfully flushed 1 messages to database","timestamp":"2025-11-11 17:07:49"}
+{"level":"info","message":"POST /api/send - ::1","timestamp":"2025-11-11 17:08:10"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 17:08:10"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 17:08:10"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 17:08:11"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 17:08:11"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 17:08:11"}
+{"level":"warn","message":"Retrying batch insert without unknown column: queued_at","timestamp":"2025-11-11 17:08:14"}
+{"level":"info","message":"Successfully flushed 1 messages to database","timestamp":"2025-11-11 17:08:14"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 17:08:41"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 17:08:41"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 17:08:41"}
+{"level":"info","message":"POST /api/send-media - ::1","timestamp":"2025-11-11 17:08:56"}
+{"level":"info","message":"POST /api/send-media - ::1","timestamp":"2025-11-11 17:08:59"}
+{"level":"info","message":"POST /api/send-media - ::1","timestamp":"2025-11-11 17:09:01"}
+{"level":"info","message":"POST /api/send-media - ::1","timestamp":"2025-11-11 17:09:07"}
+{"level":"info","message":"POST /api/send-media - ::1","timestamp":"2025-11-11 17:09:10"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 17:09:11"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 17:09:11"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 17:09:12"}
+{"level":"info","message":"POST /api/send-media - ::1","timestamp":"2025-11-11 17:09:13"}
+{"level":"info","message":"POST /api/send-media - ::1","timestamp":"2025-11-11 17:09:14"}
+{"level":"info","message":"POST /api/send-media - ::1","timestamp":"2025-11-11 17:09:16"}
+{"level":"info","message":"POST /api/send-media - ::1","timestamp":"2025-11-11 17:09:19"}
+{"level":"info","message":"POST /api/send-media - ::1","timestamp":"2025-11-11 17:09:20"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 17:09:41"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 17:09:41"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 17:09:41"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 17:10:11"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 17:10:11"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 17:10:11"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 17:10:46"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 17:10:46"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 17:10:47"}
+{"level":"info","message":"🚀 WhatsApp Multi-Automation V2 running on port 3000","timestamp":"2025-11-11 17:11:16"}
+{"level":"info","message":"📱 Dashboard: http://localhost:3000/dashboard","timestamp":"2025-11-11 17:11:16"}
+{"level":"info","message":"🔐 Login: http://localhost:3000/login","timestamp":"2025-11-11 17:11:16"}
+{"level":"info","message":"🌍 Environment: development","timestamp":"2025-11-11 17:11:16"}
+{"level":"info","message":"Initializing WhatsApp Multi-Automation System V2...","timestamp":"2025-11-11 17:11:16"}
+{"level":"info","message":"Client connected: 7OzOKa2c9ejdMtoyAAAB","timestamp":"2025-11-11 17:11:16"}
+{"level":"info","message":"Initializing 1 existing accounts...","timestamp":"2025-11-11 17:11:17"}
+{"level":"info","message":"GET /login - ::1","timestamp":"2025-11-11 17:11:18"}
+{"level":"info","message":"Client disconnected: 7OzOKa2c9ejdMtoyAAAB","timestamp":"2025-11-11 17:11:21"}
+{"level":"info","message":"Reconnected to existing account: aaa (9ff1fbf2-22a6-4575-8833-4bb36e9feea5)","timestamp":"2025-11-11 17:11:24"}
+{"level":"info","message":"Finished initializing existing accounts","timestamp":"2025-11-11 17:11:24"}
+{"level":"info","message":"System initialized successfully!","timestamp":"2025-11-11 17:11:24"}
+{"level":"info","message":"WhatsApp client authenticated for account 9ff1fbf2-22a6-4575-8833-4bb36e9feea5","timestamp":"2025-11-11 17:11:24"}
+{"level":"info","message":"WhatsApp client ready for account 9ff1fbf2-22a6-4575-8833-4bb36e9feea5 (918005780278)","timestamp":"2025-11-11 17:11:25"}
+{"level":"info","message":"POST /api/auth/login - ::ffff:127.0.0.1","timestamp":"2025-11-11 17:11:26"}
+{"level":"info","message":"Successful login for user: admin from IP: ::ffff:127.0.0.1","timestamp":"2025-11-11 17:11:26"}
+{"level":"info","message":"Client connected: r02Qta5CM8yradahAAAD","timestamp":"2025-11-11 17:11:27"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 17:11:27"}
+{"level":"info","message":"GET /api/messages - ::ffff:127.0.0.1","timestamp":"2025-11-11 17:11:27"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 17:11:27"}
+{"level":"info","message":"POST /api/send-media - ::1","timestamp":"2025-11-11 17:11:46"}
+{"level":"info","message":"POST /api/send-media - ::1","timestamp":"2025-11-11 17:11:49"}
+{"level":"info","message":"POST /api/send-media - ::1","timestamp":"2025-11-11 17:11:51"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 17:11:57"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 17:11:57"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 17:11:57"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 17:12:27"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 17:12:27"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 17:12:28"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 17:12:57"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 17:12:57"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 17:12:57"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 17:13:27"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 17:13:27"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 17:13:27"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 17:13:58"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 17:13:58"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 17:13:59"}
+{"level":"info","message":"POST /api/send-media - ::1","timestamp":"2025-11-11 17:14:21"}
+{"level":"info","message":"POST /api/send-media - ::1","timestamp":"2025-11-11 17:14:23"}
+{"level":"info","message":"POST /api/send-media - ::1","timestamp":"2025-11-11 17:14:26"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 17:14:27"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 17:14:27"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 17:14:27"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 17:14:57"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 17:14:57"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 17:14:57"}
+{"level":"info","message":"POST /api/send-media - ::1","timestamp":"2025-11-11 17:15:16"}
+{"level":"info","message":"POST /api/send-media - ::1","timestamp":"2025-11-11 17:15:17"}
+{"level":"info","message":"POST /api/send-media - ::1","timestamp":"2025-11-11 17:15:17"}
+{"level":"info","message":"POST /api/send-media - ::1","timestamp":"2025-11-11 17:15:17"}
+{"level":"info","message":"POST /api/send-media - ::1","timestamp":"2025-11-11 17:15:18"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 17:15:28"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 17:15:28"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 17:15:28"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 17:15:57"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 17:15:57"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 17:15:57"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 17:16:27"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 17:16:27"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 17:16:27"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 17:16:57"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 17:16:57"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 17:16:58"}
+{"level":"info","message":"🚀 WhatsApp Multi-Automation V2 running on port 3000","timestamp":"2025-11-11 17:17:23"}
+{"level":"info","message":"📱 Dashboard: http://localhost:3000/dashboard","timestamp":"2025-11-11 17:17:23"}
+{"level":"info","message":"🔐 Login: http://localhost:3000/login","timestamp":"2025-11-11 17:17:23"}
+{"level":"info","message":"🌍 Environment: development","timestamp":"2025-11-11 17:17:23"}
+{"level":"info","message":"Initializing WhatsApp Multi-Automation System V2...","timestamp":"2025-11-11 17:17:23"}
+{"level":"info","message":"Initializing 1 existing accounts...","timestamp":"2025-11-11 17:17:23"}
+{"level":"info","message":"GET /login - ::ffff:127.0.0.1","timestamp":"2025-11-11 17:17:24"}
+{"level":"info","message":"POST /api/auth/login - ::1","timestamp":"2025-11-11 17:17:31"}
+{"level":"info","message":"Successful login for user: admin from IP: ::1","timestamp":"2025-11-11 17:17:31"}
+{"level":"info","message":"Reconnected to existing account: aaa (9ff1fbf2-22a6-4575-8833-4bb36e9feea5)","timestamp":"2025-11-11 17:17:31"}
+{"level":"info","message":"Finished initializing existing accounts","timestamp":"2025-11-11 17:17:31"}
+{"level":"info","message":"System initialized successfully!","timestamp":"2025-11-11 17:17:31"}
+{"level":"info","message":"WhatsApp client authenticated for account 9ff1fbf2-22a6-4575-8833-4bb36e9feea5","timestamp":"2025-11-11 17:17:32"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 17:17:32"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 17:17:32"}
+{"level":"info","message":"Client connected: Sz_bCTSCmeVkYbBRAAAB","timestamp":"2025-11-11 17:17:32"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 17:17:32"}
+{"level":"info","message":"WhatsApp client ready for account 9ff1fbf2-22a6-4575-8833-4bb36e9feea5 (918005780278)","timestamp":"2025-11-11 17:17:33"}
+{"level":"info","message":"POST /api/send - ::1","timestamp":"2025-11-11 17:17:45"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 17:17:45"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 17:17:45"}
+{"level":"warn","message":"Retrying batch insert without unknown column: queued_at","timestamp":"2025-11-11 17:17:48"}
+{"level":"info","message":"Successfully flushed 1 messages to database","timestamp":"2025-11-11 17:17:48"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 17:18:02"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 17:18:02"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 17:18:02"}
+{"level":"info","message":"POST /api/send - ::1","timestamp":"2025-11-11 17:18:29"}
+{"level":"error","message":"Error sending message: Evaluation failed: b","stack":"Error: Evaluation failed: b\n    at ExecutionContext._ExecutionContext_evaluate (D:\\admin123\\node_modules\\puppeteer-core\\lib\\cjs\\puppeteer\\common\\ExecutionContext.js:229:15)\n    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)\n    at async ExecutionContext.evaluate (D:\\admin123\\node_modules\\puppeteer-core\\lib\\cjs\\puppeteer\\common\\ExecutionContext.js:107:16)\n    at async Client.sendMessage (D:\\admin123\\node_modules\\whatsapp-web.js\\src\\Client.js:1038:25)\n    at async WhatsAppManager.sendMessage (D:\\admin123\\utils\\whatsappManager.js:464:22)\n    at async D:\\admin123\\index.js:397:20","timestamp":"2025-11-11 17:18:29"}
+{"level":"info","message":"POST /api/send - ::1","timestamp":"2025-11-11 17:18:31"}
+{"level":"error","message":"Error sending message: Evaluation failed: b","stack":"Error: Evaluation failed: b\n    at ExecutionContext._ExecutionContext_evaluate (D:\\admin123\\node_modules\\puppeteer-core\\lib\\cjs\\puppeteer\\common\\ExecutionContext.js:229:15)\n    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)\n    at async ExecutionContext.evaluate (D:\\admin123\\node_modules\\puppeteer-core\\lib\\cjs\\puppeteer\\common\\ExecutionContext.js:107:16)\n    at async Client.sendMessage (D:\\admin123\\node_modules\\whatsapp-web.js\\src\\Client.js:1038:25)\n    at async WhatsAppManager.sendMessage (D:\\admin123\\utils\\whatsappManager.js:464:22)\n    at async D:\\admin123\\index.js:397:20","timestamp":"2025-11-11 17:18:31"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 17:18:32"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 17:18:32"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 17:18:32"}
+{"level":"warn","message":"Retrying batch insert without unknown column: queued_at","timestamp":"2025-11-11 17:18:33"}
+{"level":"info","message":"Successfully flushed 2 messages to database","timestamp":"2025-11-11 17:18:33"}
+{"level":"info","message":"POST /api/send - ::1","timestamp":"2025-11-11 17:18:38"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 17:18:39"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 17:18:39"}
+{"level":"warn","message":"Retrying batch insert without unknown column: queued_at","timestamp":"2025-11-11 17:18:43"}
+{"level":"info","message":"Successfully flushed 1 messages to database","timestamp":"2025-11-11 17:18:43"}
+{"level":"info","message":"POST /api/send-media - ::1","timestamp":"2025-11-11 17:18:54"}
+{"level":"info","message":"POST /api/send-media - ::1","timestamp":"2025-11-11 17:18:56"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 17:19:02"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 17:19:02"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 17:19:02"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 17:19:32"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 17:19:32"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 17:19:32"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 17:20:02"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 17:20:02"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 17:20:03"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 17:20:33"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 17:20:33"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 17:20:33"}
+{"level":"info","message":"GET /api/accounts/9ff1fbf2-22a6-4575-8833-4bb36e9feea5/qr - ::1","timestamp":"2025-11-11 17:21:00"}
+{"level":"info","message":"GET /api/accounts/9ff1fbf2-22a6-4575-8833-4bb36e9feea5/qr - ::1","timestamp":"2025-11-11 17:21:02"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 17:21:02"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 17:21:02"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 17:21:02"}
+{"level":"info","message":"GET /api/accounts/9ff1fbf2-22a6-4575-8833-4bb36e9feea5/webhooks - ::1","timestamp":"2025-11-11 17:21:03"}
+{"level":"info","message":"🚀 WhatsApp Multi-Automation V2 running on port 3000","timestamp":"2025-11-11 17:21:27"}
+{"level":"info","message":"📱 Dashboard: http://localhost:3000/dashboard","timestamp":"2025-11-11 17:21:27"}
+{"level":"info","message":"🔐 Login: http://localhost:3000/login","timestamp":"2025-11-11 17:21:27"}
+{"level":"info","message":"🌍 Environment: development","timestamp":"2025-11-11 17:21:27"}
+{"level":"info","message":"Initializing WhatsApp Multi-Automation System V2...","timestamp":"2025-11-11 17:21:27"}
+{"level":"info","message":"Client connected: Y-TRwfCWTc-xe1SPAAAB","timestamp":"2025-11-11 17:21:27"}
+{"level":"info","message":"Initializing 1 existing accounts...","timestamp":"2025-11-11 17:21:27"}
+{"level":"info","message":"GET /api/accounts - ::ffff:127.0.0.1","timestamp":"2025-11-11 17:21:32"}
+{"level":"warn","message":"Unauthorized API access attempt: GET /api/accounts from ::ffff:127.0.0.1","timestamp":"2025-11-11 17:21:32"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 17:21:32"}
+{"level":"info","message":"GET /api/accounts - ::ffff:127.0.0.1","timestamp":"2025-11-11 17:21:32"}
+{"level":"warn","message":"Unauthorized API access attempt: GET /api/accounts from ::ffff:127.0.0.1","timestamp":"2025-11-11 17:21:32"}
+{"level":"info","message":"Reconnected to existing account: aaa (9ff1fbf2-22a6-4575-8833-4bb36e9feea5)","timestamp":"2025-11-11 17:21:33"}
+{"level":"info","message":"Finished initializing existing accounts","timestamp":"2025-11-11 17:21:33"}
+{"level":"info","message":"System initialized successfully!","timestamp":"2025-11-11 17:21:33"}
+{"level":"info","message":"WhatsApp client authenticated for account 9ff1fbf2-22a6-4575-8833-4bb36e9feea5","timestamp":"2025-11-11 17:21:34"}
+{"level":"info","message":"WhatsApp client ready for account 9ff1fbf2-22a6-4575-8833-4bb36e9feea5 (918005780278)","timestamp":"2025-11-11 17:21:34"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 17:22:02"}
+{"level":"warn","message":"Unauthorized API access attempt: GET /api/accounts from ::1","timestamp":"2025-11-11 17:22:02"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 17:22:02"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 17:22:02"}
+{"level":"warn","message":"Unauthorized API access attempt: GET /api/accounts from ::1","timestamp":"2025-11-11 17:22:02"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 17:22:32"}
+{"level":"warn","message":"Unauthorized API access attempt: GET /api/accounts from ::1","timestamp":"2025-11-11 17:22:32"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 17:22:32"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 17:22:32"}
+{"level":"warn","message":"Unauthorized API access attempt: GET /api/accounts from ::1","timestamp":"2025-11-11 17:22:32"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 17:23:02"}
+{"level":"warn","message":"Unauthorized API access attempt: GET /api/accounts from ::1","timestamp":"2025-11-11 17:23:02"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 17:23:02"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 17:23:02"}
+{"level":"warn","message":"Unauthorized API access attempt: GET /api/accounts from ::1","timestamp":"2025-11-11 17:23:02"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 17:23:32"}
+{"level":"warn","message":"Unauthorized API access attempt: GET /api/accounts from ::1","timestamp":"2025-11-11 17:23:32"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 17:23:32"}
+{"level":"warn","message":"Unauthorized API access attempt: GET /api/accounts from ::1","timestamp":"2025-11-11 17:23:32"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 17:23:32"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 17:24:17"}
+{"level":"warn","message":"Unauthorized API access attempt: GET /api/accounts from ::1","timestamp":"2025-11-11 17:24:17"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 17:24:17"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 17:24:17"}
+{"level":"warn","message":"Unauthorized API access attempt: GET /api/accounts from ::1","timestamp":"2025-11-11 17:24:17"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 17:25:17"}
+{"level":"warn","message":"Unauthorized API access attempt: GET /api/accounts from ::1","timestamp":"2025-11-11 17:25:17"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 17:25:17"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 17:25:17"}
+{"level":"warn","message":"Unauthorized API access attempt: GET /api/accounts from ::1","timestamp":"2025-11-11 17:25:17"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 17:26:17"}
+{"level":"warn","message":"Unauthorized API access attempt: GET /api/accounts from ::1","timestamp":"2025-11-11 17:26:17"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 17:26:17"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 17:26:17"}
+{"level":"warn","message":"Unauthorized API access attempt: GET /api/accounts from ::1","timestamp":"2025-11-11 17:26:17"}
+{"level":"info","message":"SIGINT received, flushing message queue...","timestamp":"2025-11-11 17:26:24"}
+{"level":"info","message":"🚀 WhatsApp Multi-Automation V2 running on port 3000","timestamp":"2025-11-11 17:26:42"}
+{"level":"info","message":"📱 Dashboard: http://localhost:3000/dashboard","timestamp":"2025-11-11 17:26:42"}
+{"level":"info","message":"🔐 Login: http://localhost:3000/login","timestamp":"2025-11-11 17:26:42"}
+{"level":"info","message":"🌍 Environment: development","timestamp":"2025-11-11 17:26:42"}
+{"level":"info","message":"Initializing WhatsApp Multi-Automation System V2...","timestamp":"2025-11-11 17:26:42"}
+{"level":"info","message":"Initializing 1 existing accounts...","timestamp":"2025-11-11 17:26:43"}
+{"level":"info","message":"Client connected: -yh6h6m81CiEB8N_AAAB","timestamp":"2025-11-11 17:26:45"}
+{"level":"info","message":"Reconnected to existing account: aaa (9ff1fbf2-22a6-4575-8833-4bb36e9feea5)","timestamp":"2025-11-11 17:26:49"}
+{"level":"info","message":"Finished initializing existing accounts","timestamp":"2025-11-11 17:26:49"}
+{"level":"info","message":"System initialized successfully!","timestamp":"2025-11-11 17:26:49"}
+{"level":"info","message":"WhatsApp client authenticated for account 9ff1fbf2-22a6-4575-8833-4bb36e9feea5","timestamp":"2025-11-11 17:26:49"}
+{"level":"info","message":"WhatsApp client ready for account 9ff1fbf2-22a6-4575-8833-4bb36e9feea5 (918005780278)","timestamp":"2025-11-11 17:26:50"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 17:27:17"}
+{"level":"warn","message":"Unauthorized API access attempt: GET /api/accounts from ::1","timestamp":"2025-11-11 17:27:17"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 17:27:17"}
+{"level":"warn","message":"Unauthorized API access attempt: GET /api/messages from ::1","timestamp":"2025-11-11 17:27:17"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 17:27:17"}
+{"level":"warn","message":"Unauthorized API access attempt: GET /api/accounts from ::1","timestamp":"2025-11-11 17:27:17"}
+{"level":"info","message":"GET /login - ::1","timestamp":"2025-11-11 17:27:25"}
+{"level":"info","message":"Client disconnected: -yh6h6m81CiEB8N_AAAB","timestamp":"2025-11-11 17:27:26"}
+{"level":"info","message":"POST /api/auth/login - ::1","timestamp":"2025-11-11 17:27:31"}
+{"level":"info","message":"Successful login for user: admin from IP: ::1","timestamp":"2025-11-11 17:27:31"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 17:27:32"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 17:27:32"}
+{"level":"info","message":"Client connected: OaTsNQuDhVA9YXVyAAAD","timestamp":"2025-11-11 17:27:32"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 17:27:32"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 17:28:02"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 17:28:02"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 17:28:02"}
+{"level":"info","message":"POST /api/accounts - ::1","timestamp":"2025-11-11 17:28:16"}
+{"level":"info","message":"Account created: 85652d60-d0f0-4b0e-96cf-b31e51b9719f","timestamp":"2025-11-11 17:28:17"}
+{"level":"info","message":"Account created: 85652d60-d0f0-4b0e-96cf-b31e51b9719f (maja nhi aaya) in 329ms","timestamp":"2025-11-11 17:28:17"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 17:28:17"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 17:28:17"}
+{"level":"info","message":"QR code generated for account 85652d60-d0f0-4b0e-96cf-b31e51b9719f","timestamp":"2025-11-11 17:28:25"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 17:28:32"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 17:28:32"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 17:28:32"}
+{"level":"info","message":"GET /api/accounts/85652d60-d0f0-4b0e-96cf-b31e51b9719f/qr - ::1","timestamp":"2025-11-11 17:28:37"}
+{"level":"info","message":"DELETE /api/accounts/85652d60-d0f0-4b0e-96cf-b31e51b9719f - ::1","timestamp":"2025-11-11 17:28:45"}
+{"level":"info","message":"Account deleted: 85652d60-d0f0-4b0e-96cf-b31e51b9719f","timestamp":"2025-11-11 17:28:46"}
+{"level":"info","message":"Account deleted: 85652d60-d0f0-4b0e-96cf-b31e51b9719f","timestamp":"2025-11-11 17:28:46"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 17:28:46"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 17:28:46"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 17:29:02"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 17:29:02"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 17:29:02"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 17:29:32"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 17:29:32"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 17:29:32"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 17:30:02"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 17:30:03"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 17:30:03"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 17:30:33"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 17:30:33"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 17:30:33"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 17:31:14"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 17:31:14"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 17:31:14"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 17:32:15"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 17:32:15"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 17:32:15"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 17:33:16"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 17:33:16"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 17:33:16"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 17:34:16"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 17:34:17"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 17:34:17"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 17:35:18"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 17:35:18"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 17:35:18"}
+{"level":"info","message":"🚀 WhatsApp Multi-Automation V2 running on port 3000","timestamp":"2025-11-11 17:35:35"}
+{"level":"info","message":"📱 Dashboard: http://localhost:3000/dashboard","timestamp":"2025-11-11 17:35:35"}
+{"level":"info","message":"🔐 Login: http://localhost:3000/login","timestamp":"2025-11-11 17:35:35"}
+{"level":"info","message":"🌍 Environment: development","timestamp":"2025-11-11 17:35:35"}
+{"level":"info","message":"Initializing WhatsApp Multi-Automation System V2...","timestamp":"2025-11-11 17:35:35"}
+{"level":"info","message":"Initializing 1 existing accounts...","timestamp":"2025-11-11 17:35:35"}
+{"level":"info","message":"Client connected: kQHo_5RDePj8UVeFAAAB","timestamp":"2025-11-11 17:35:36"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 17:35:40"}
+{"level":"warn","message":"Unauthorized API access attempt: GET /api/messages from ::1","timestamp":"2025-11-11 17:35:40"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 17:35:40"}
+{"level":"warn","message":"Unauthorized API access attempt: GET /api/accounts from ::1","timestamp":"2025-11-11 17:35:40"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 17:35:40"}
+{"level":"warn","message":"Unauthorized API access attempt: GET /api/accounts from ::1","timestamp":"2025-11-11 17:35:40"}
+{"level":"info","message":"Reconnected to existing account: aaa (9ff1fbf2-22a6-4575-8833-4bb36e9feea5)","timestamp":"2025-11-11 17:35:41"}
+{"level":"info","message":"Finished initializing existing accounts","timestamp":"2025-11-11 17:35:41"}
+{"level":"info","message":"System initialized successfully!","timestamp":"2025-11-11 17:35:41"}
+{"level":"info","message":"Client disconnected: kQHo_5RDePj8UVeFAAAB","timestamp":"2025-11-11 17:35:42"}
+{"level":"info","message":"Client connected: _IJEzx4C7-H7SxmEAAAD","timestamp":"2025-11-11 17:35:42"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 17:35:42"}
+{"level":"warn","message":"Unauthorized API access attempt: GET /api/accounts from ::1","timestamp":"2025-11-11 17:35:42"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 17:35:42"}
+{"level":"warn","message":"Unauthorized API access attempt: GET /api/messages from ::1","timestamp":"2025-11-11 17:35:42"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 17:35:42"}
+{"level":"warn","message":"Unauthorized API access attempt: GET /api/accounts from ::1","timestamp":"2025-11-11 17:35:42"}
+{"level":"info","message":"WhatsApp client authenticated for account 9ff1fbf2-22a6-4575-8833-4bb36e9feea5","timestamp":"2025-11-11 17:35:42"}
+{"level":"info","message":"Client disconnected: _IJEzx4C7-H7SxmEAAAD","timestamp":"2025-11-11 17:35:44"}
+{"level":"info","message":"WhatsApp client ready for account 9ff1fbf2-22a6-4575-8833-4bb36e9feea5 (918005780278)","timestamp":"2025-11-11 17:35:44"}
+{"level":"info","message":"GET /login - ::1","timestamp":"2025-11-11 17:35:47"}
+{"level":"info","message":"POST /api/auth/login - ::1","timestamp":"2025-11-11 17:35:52"}
+{"level":"info","message":"Successful login for user: admin from IP: ::1","timestamp":"2025-11-11 17:35:52"}
+{"level":"info","message":"Client connected: FTyW3uBCz3VjbWCcAAAF","timestamp":"2025-11-11 17:35:53"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 17:35:53"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 17:35:53"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 17:35:54"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 17:35:56"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 17:36:00"}
+{"level":"info","message":"GET /api/accounts/9ff1fbf2-22a6-4575-8833-4bb36e9feea5/webhooks - ::1","timestamp":"2025-11-11 17:36:00"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 17:36:02"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 17:36:12"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 17:36:13"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 17:36:15"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 17:36:16"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 17:36:16"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 17:36:16"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 17:36:18"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 17:36:18"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 17:36:18"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 17:36:19"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 17:36:19"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 17:36:19"}
+{"level":"info","message":"Client disconnected: FTyW3uBCz3VjbWCcAAAF","timestamp":"2025-11-11 17:36:20"}
+{"level":"info","message":"Client connected: ICwev-5dS2l0C5ldAAAH","timestamp":"2025-11-11 17:36:20"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 17:36:20"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 17:36:20"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 17:36:20"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 17:36:24"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 17:36:28"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 17:36:28"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 17:36:28"}
+{"level":"info","message":"POST /api/accounts - ::1","timestamp":"2025-11-11 17:36:43"}
+{"level":"info","message":"Account created: 4d986455-c88a-4aff-b77b-45ede3df83a7","timestamp":"2025-11-11 17:36:43"}
+{"level":"info","message":"Account created: 4d986455-c88a-4aff-b77b-45ede3df83a7 (maja nhi aaya) in 319ms","timestamp":"2025-11-11 17:36:43"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 17:36:43"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 17:36:43"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 17:36:47"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 17:36:50"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 17:36:50"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 17:36:50"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 17:36:53"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 17:36:53"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 17:36:53"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 17:36:53"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 17:36:53"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 17:36:53"}
+{"level":"info","message":"QR code generated for account 4d986455-c88a-4aff-b77b-45ede3df83a7","timestamp":"2025-11-11 17:36:54"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 17:36:54"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 17:36:55"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 17:36:55"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 17:36:55"}
+{"level":"info","message":"GET /api/accounts/4d986455-c88a-4aff-b77b-45ede3df83a7/qr - ::1","timestamp":"2025-11-11 17:36:58"}
+{"level":"info","message":"WhatsApp client authenticated for account 4d986455-c88a-4aff-b77b-45ede3df83a7","timestamp":"2025-11-11 17:37:17"}
+{"level":"info","message":"WhatsApp client ready for account 4d986455-c88a-4aff-b77b-45ede3df83a7 (919649286762)","timestamp":"2025-11-11 17:37:19"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 17:37:20"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 17:37:20"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 17:37:20"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 17:37:22"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 17:37:50"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 17:37:50"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 17:37:50"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 17:38:20"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 17:38:20"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 17:38:20"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 17:38:51"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 17:38:51"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 17:38:51"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 17:39:21"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 17:39:21"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 17:39:21"}
+{"level":"info","message":"🚀 WhatsApp Multi-Automation V2 running on port 3000","timestamp":"2025-11-11 17:39:38"}
+{"level":"info","message":"📱 Dashboard: http://localhost:3000/dashboard","timestamp":"2025-11-11 17:39:38"}
+{"level":"info","message":"🔐 Login: http://localhost:3000/login","timestamp":"2025-11-11 17:39:38"}
+{"level":"info","message":"🌍 Environment: development","timestamp":"2025-11-11 17:39:38"}
+{"level":"info","message":"Initializing WhatsApp Multi-Automation System V2...","timestamp":"2025-11-11 17:39:38"}
+{"level":"info","message":"Client connected: o3cc3IODi35516jkAAAB","timestamp":"2025-11-11 17:39:38"}
+{"level":"info","message":"Initializing 2 existing accounts...","timestamp":"2025-11-11 17:39:39"}
+{"level":"info","message":"GET /login - ::1","timestamp":"2025-11-11 17:39:40"}
+{"level":"info","message":"Client disconnected: o3cc3IODi35516jkAAAB","timestamp":"2025-11-11 17:39:41"}
+{"level":"info","message":"POST /api/auth/login - ::1","timestamp":"2025-11-11 17:39:46"}
+{"level":"info","message":"Successful login for user: admin from IP: ::1","timestamp":"2025-11-11 17:39:46"}
+{"level":"info","message":"Client connected: pHxGInzC9z4z0oYcAAAD","timestamp":"2025-11-11 17:39:47"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 17:39:47"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 17:39:47"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 17:39:47"}
+{"level":"info","message":"Reconnected to existing account: maja nhi aaya (4d986455-c88a-4aff-b77b-45ede3df83a7)","timestamp":"2025-11-11 17:39:49"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 17:39:50"}
+{"level":"info","message":"WhatsApp client authenticated for account 4d986455-c88a-4aff-b77b-45ede3df83a7","timestamp":"2025-11-11 17:39:50"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 17:39:51"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 17:39:51"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 17:39:51"}
+{"level":"info","message":"WhatsApp client ready for account 4d986455-c88a-4aff-b77b-45ede3df83a7 (919649286762)","timestamp":"2025-11-11 17:39:51"}
+{"level":"info","message":"Reconnected to existing account: aaa (9ff1fbf2-22a6-4575-8833-4bb36e9feea5)","timestamp":"2025-11-11 17:39:57"}
+{"level":"info","message":"Finished initializing existing accounts","timestamp":"2025-11-11 17:39:57"}
+{"level":"info","message":"System initialized successfully!","timestamp":"2025-11-11 17:39:57"}
+{"level":"info","message":"WhatsApp client authenticated for account 9ff1fbf2-22a6-4575-8833-4bb36e9feea5","timestamp":"2025-11-11 17:39:57"}
+{"level":"info","message":"POST /api/accounts - ::1","timestamp":"2025-11-11 17:39:58"}
+{"level":"info","message":"Account created: 99487ba3-8602-4720-b15e-343cbea64186","timestamp":"2025-11-11 17:39:59"}
+{"level":"info","message":"Account created: 99487ba3-8602-4720-b15e-343cbea64186 (wait) in 316ms","timestamp":"2025-11-11 17:39:59"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 17:39:59"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 17:39:59"}
+{"level":"info","message":"WhatsApp client ready for account 9ff1fbf2-22a6-4575-8833-4bb36e9feea5 (918005780278)","timestamp":"2025-11-11 17:39:59"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 17:40:02"}
+{"level":"info","message":"QR code generated for account 99487ba3-8602-4720-b15e-343cbea64186","timestamp":"2025-11-11 17:40:06"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 17:40:17"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 17:40:17"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 17:40:17"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 17:40:20"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 17:40:20"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 17:40:20"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 17:40:26"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 17:40:47"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 17:40:47"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 17:40:47"}
+{"level":"info","message":"QR code generated for account 99487ba3-8602-4720-b15e-343cbea64186","timestamp":"2025-11-11 17:41:06"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 17:41:17"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 17:41:17"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 17:41:18"}
+{"level":"info","message":"QR code generated for account 99487ba3-8602-4720-b15e-343cbea64186","timestamp":"2025-11-11 17:41:26"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 17:41:28"}
+{"level":"info","message":"QR code generated for account 99487ba3-8602-4720-b15e-343cbea64186","timestamp":"2025-11-11 17:41:46"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 17:41:47"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 17:41:47"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 17:41:47"}
+{"level":"info","message":"QR code generated for account 99487ba3-8602-4720-b15e-343cbea64186","timestamp":"2025-11-11 17:42:06"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 17:42:18"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 17:42:18"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 17:42:18"}
+{"level":"info","message":"QR code generated for account 99487ba3-8602-4720-b15e-343cbea64186","timestamp":"2025-11-11 17:42:26"}
+{"level":"warn","message":"Retrying webhook ab944b2e-c267-4913-8bed-b155b0579fb2 (attempt 1/2)","timestamp":"2025-11-11 17:42:36"}
+{"level":"warn","message":"Retrying webhook ab944b2e-c267-4913-8bed-b155b0579fb2 (attempt 2/2)","timestamp":"2025-11-11 17:42:38"}
+{"level":"warn","message":"Retrying batch insert without unknown column: queued_at","timestamp":"2025-11-11 17:42:38"}
+{"level":"info","message":"Successfully flushed 4 messages to database","timestamp":"2025-11-11 17:42:38"}
+{"level":"warn","message":"Retrying batch insert without unknown column: queued_at","timestamp":"2025-11-11 17:42:43"}
+{"level":"info","message":"Successfully flushed 2 messages to database","timestamp":"2025-11-11 17:42:43"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 17:42:47"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 17:42:47"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 17:42:48"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 17:43:18"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 17:43:18"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 17:43:18"}
+{"level":"info","message":"QR code generated for account 99487ba3-8602-4720-b15e-343cbea64186","timestamp":"2025-11-11 17:43:37"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 17:44:18"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 17:44:18"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 17:44:18"}
+{"level":"info","message":"QR code generated for account 99487ba3-8602-4720-b15e-343cbea64186","timestamp":"2025-11-11 17:44:37"}
+{"level":"info","message":"QR code generated for account 99487ba3-8602-4720-b15e-343cbea64186","timestamp":"2025-11-11 17:44:58"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 17:45:17"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 17:45:17"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 17:45:18"}
+{"level":"info","message":"QR code generated for account 99487ba3-8602-4720-b15e-343cbea64186","timestamp":"2025-11-11 17:45:18"}
+{"level":"info","message":"QR code generated for account 99487ba3-8602-4720-b15e-343cbea64186","timestamp":"2025-11-11 17:45:37"}
+{"level":"info","message":"QR code generated for account 99487ba3-8602-4720-b15e-343cbea64186","timestamp":"2025-11-11 17:45:58"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 17:46:18"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 17:46:18"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 17:46:18"}
+{"level":"info","message":"🚀 WhatsApp Multi-Automation V2 running on port 3000","timestamp":"2025-11-11 17:46:54"}
+{"level":"info","message":"📱 Dashboard: http://localhost:3000/dashboard","timestamp":"2025-11-11 17:46:54"}
+{"level":"info","message":"🔐 Login: http://localhost:3000/login","timestamp":"2025-11-11 17:46:54"}
+{"level":"info","message":"🌍 Environment: development","timestamp":"2025-11-11 17:46:54"}
+{"level":"info","message":"Initializing WhatsApp Multi-Automation System V2...","timestamp":"2025-11-11 17:46:54"}
+{"level":"info","message":"Initializing 3 existing accounts...","timestamp":"2025-11-11 17:46:54"}
+{"level":"info","message":"Client connected: IXXjS5m3lBUj7tm5AAAB","timestamp":"2025-11-11 17:46:54"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 17:46:57"}
+{"level":"warn","message":"Unauthorized API access attempt: GET /api/messages from ::1","timestamp":"2025-11-11 17:46:57"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 17:46:57"}
+{"level":"warn","message":"Unauthorized API access attempt: GET /api/accounts from ::1","timestamp":"2025-11-11 17:46:57"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 17:46:57"}
+{"level":"warn","message":"Unauthorized API access attempt: GET /api/accounts from ::1","timestamp":"2025-11-11 17:46:57"}
+{"level":"info","message":"Client disconnected: IXXjS5m3lBUj7tm5AAAB","timestamp":"2025-11-11 17:46:59"}
+{"level":"info","message":"GET /login - ::1","timestamp":"2025-11-11 17:47:00"}
+{"level":"info","message":"Reconnected to existing account: wait (99487ba3-8602-4720-b15e-343cbea64186)","timestamp":"2025-11-11 17:47:01"}
+{"level":"info","message":"QR code generated for account 99487ba3-8602-4720-b15e-343cbea64186","timestamp":"2025-11-11 17:47:03"}
+{"level":"info","message":"POST /api/auth/login - ::1","timestamp":"2025-11-11 17:47:06"}
+{"level":"info","message":"Successful login for user: admin from IP: ::1","timestamp":"2025-11-11 17:47:06"}
+{"level":"info","message":"Client connected: hPFkLK7Pgx8wsObNAAAD","timestamp":"2025-11-11 17:47:07"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 17:47:07"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 17:47:07"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 17:47:07"}
+{"level":"info","message":"Reconnected to existing account: maja nhi aaya (4d986455-c88a-4aff-b77b-45ede3df83a7)","timestamp":"2025-11-11 17:47:09"}
+{"level":"info","message":"WhatsApp client authenticated for account 4d986455-c88a-4aff-b77b-45ede3df83a7","timestamp":"2025-11-11 17:47:10"}
+{"level":"info","message":"WhatsApp client ready for account 4d986455-c88a-4aff-b77b-45ede3df83a7 (919649286762)","timestamp":"2025-11-11 17:47:11"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 17:47:11"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 17:47:14"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 17:47:14"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 17:47:14"}
+{"level":"info","message":"Reconnected to existing account: aaa (9ff1fbf2-22a6-4575-8833-4bb36e9feea5)","timestamp":"2025-11-11 17:47:17"}
+{"level":"info","message":"Finished initializing existing accounts","timestamp":"2025-11-11 17:47:17"}
+{"level":"info","message":"System initialized successfully!","timestamp":"2025-11-11 17:47:17"}
+{"level":"info","message":"WhatsApp client authenticated for account 9ff1fbf2-22a6-4575-8833-4bb36e9feea5","timestamp":"2025-11-11 17:47:18"}
+{"level":"info","message":"WhatsApp client ready for account 9ff1fbf2-22a6-4575-8833-4bb36e9feea5 (918005780278)","timestamp":"2025-11-11 17:47:18"}
+{"level":"info","message":"DELETE /api/accounts/99487ba3-8602-4720-b15e-343cbea64186 - ::1","timestamp":"2025-11-11 17:47:19"}
+{"level":"info","message":"Account deleted: 99487ba3-8602-4720-b15e-343cbea64186","timestamp":"2025-11-11 17:47:20"}
+{"level":"info","message":"Account deleted: 99487ba3-8602-4720-b15e-343cbea64186","timestamp":"2025-11-11 17:47:20"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 17:47:20"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 17:47:20"}
+{"level":"info","message":"POST /api/accounts - ::1","timestamp":"2025-11-11 17:47:29"}
+{"level":"info","message":"Account created: 5002d9f1-8c1d-4bc4-a8df-cb90bc19fd33","timestamp":"2025-11-11 17:47:29"}
+{"level":"info","message":"Account created: 5002d9f1-8c1d-4bc4-a8df-cb90bc19fd33 (ddfsd) in 304ms","timestamp":"2025-11-11 17:47:29"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 17:47:29"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 17:47:29"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 17:47:32"}
+{"level":"info","message":"QR code generated for account 5002d9f1-8c1d-4bc4-a8df-cb90bc19fd33","timestamp":"2025-11-11 17:47:36"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 17:47:37"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 17:47:37"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 17:47:37"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 17:47:50"}
+{"level":"info","message":"GET /api/accounts/5002d9f1-8c1d-4bc4-a8df-cb90bc19fd33/webhooks - ::1","timestamp":"2025-11-11 17:47:50"}
+{"level":"info","message":"GET /api/accounts/4d986455-c88a-4aff-b77b-45ede3df83a7/webhooks - ::1","timestamp":"2025-11-11 17:47:50"}
+{"level":"info","message":"GET /api/accounts/9ff1fbf2-22a6-4575-8833-4bb36e9feea5/webhooks - ::1","timestamp":"2025-11-11 17:47:50"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 17:47:55"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 17:47:57"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 17:47:57"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 17:47:58"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 17:47:58"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 17:47:58"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 17:48:07"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 17:48:07"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 17:48:07"}
+{"level":"info","message":"QR code generated for account 5002d9f1-8c1d-4bc4-a8df-cb90bc19fd33","timestamp":"2025-11-11 17:48:36"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 17:48:37"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 17:48:37"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 17:48:38"}
+{"level":"info","message":"QR code generated for account 5002d9f1-8c1d-4bc4-a8df-cb90bc19fd33","timestamp":"2025-11-11 17:48:57"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 17:49:07"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 17:49:07"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 17:49:08"}
+{"level":"info","message":"QR code generated for account 5002d9f1-8c1d-4bc4-a8df-cb90bc19fd33","timestamp":"2025-11-11 17:49:16"}
+{"level":"info","message":"QR code generated for account 5002d9f1-8c1d-4bc4-a8df-cb90bc19fd33","timestamp":"2025-11-11 17:49:36"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 17:49:38"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 17:49:38"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 17:49:38"}
+{"level":"info","message":"QR code generated for account 5002d9f1-8c1d-4bc4-a8df-cb90bc19fd33","timestamp":"2025-11-11 17:49:56"}
+{"level":"info","message":"Client disconnected: hPFkLK7Pgx8wsObNAAAD","timestamp":"2025-11-11 17:50:02"}
+{"level":"info","message":"Client connected: vjjKWE2mJJXxfbLeAAAF","timestamp":"2025-11-11 17:50:02"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 17:50:02"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 17:50:02"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 17:50:02"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 17:50:02"}
+{"level":"info","message":"🚀 WhatsApp Multi-Automation V2 running on port 3000","timestamp":"2025-11-11 17:50:24"}
+{"level":"info","message":"📱 Dashboard: http://localhost:3000/dashboard","timestamp":"2025-11-11 17:50:24"}
+{"level":"info","message":"🔐 Login: http://localhost:3000/login","timestamp":"2025-11-11 17:50:24"}
+{"level":"info","message":"🌍 Environment: development","timestamp":"2025-11-11 17:50:24"}
+{"level":"info","message":"Initializing WhatsApp Multi-Automation System V2...","timestamp":"2025-11-11 17:50:24"}
+{"level":"info","message":"Initializing 3 existing accounts...","timestamp":"2025-11-11 17:50:25"}
+{"level":"info","message":"Client connected: UrmlNd3RFeNWcA6XAAAB","timestamp":"2025-11-11 17:50:25"}
+{"level":"info","message":"Client disconnected: UrmlNd3RFeNWcA6XAAAB","timestamp":"2025-11-11 17:50:25"}
+{"level":"info","message":"GET /login - ::1","timestamp":"2025-11-11 17:50:26"}
+{"level":"info","message":"POST /api/auth/login - ::1","timestamp":"2025-11-11 17:50:32"}
+{"level":"info","message":"Successful login for user: admin from IP: ::1","timestamp":"2025-11-11 17:50:32"}
+{"level":"info","message":"Reconnected to existing account: ddfsd (5002d9f1-8c1d-4bc4-a8df-cb90bc19fd33)","timestamp":"2025-11-11 17:50:33"}
+{"level":"info","message":"Client connected: EgpBJ7DDEssY4Z-TAAAD","timestamp":"2025-11-11 17:50:33"}
+{"level":"info","message":"QR code generated for account 5002d9f1-8c1d-4bc4-a8df-cb90bc19fd33","timestamp":"2025-11-11 17:50:33"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 17:50:33"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 17:50:33"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 17:50:34"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 17:50:34"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 17:50:37"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 17:50:37"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 17:50:39"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 17:50:39"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 17:50:39"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 17:50:39"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 17:50:40"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 17:50:40"}
+{"level":"info","message":"Reconnected to existing account: maja nhi aaya (4d986455-c88a-4aff-b77b-45ede3df83a7)","timestamp":"2025-11-11 17:50:41"}
+{"level":"info","message":"WhatsApp client authenticated for account 4d986455-c88a-4aff-b77b-45ede3df83a7","timestamp":"2025-11-11 17:50:42"}
+{"level":"info","message":"WhatsApp client ready for account 4d986455-c88a-4aff-b77b-45ede3df83a7 (919649286762)","timestamp":"2025-11-11 17:50:45"}
+{"level":"info","message":"Reconnected to existing account: aaa (9ff1fbf2-22a6-4575-8833-4bb36e9feea5)","timestamp":"2025-11-11 17:50:49"}
+{"level":"info","message":"Finished initializing existing accounts","timestamp":"2025-11-11 17:50:49"}
+{"level":"info","message":"System initialized successfully!","timestamp":"2025-11-11 17:50:49"}
+{"level":"info","message":"WhatsApp client authenticated for account 9ff1fbf2-22a6-4575-8833-4bb36e9feea5","timestamp":"2025-11-11 17:50:50"}
+{"level":"info","message":"WhatsApp client ready for account 9ff1fbf2-22a6-4575-8833-4bb36e9feea5 (918005780278)","timestamp":"2025-11-11 17:50:51"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 17:51:03"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 17:51:03"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 17:51:04"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 17:51:04"}
+{"level":"info","message":"QR code generated for account 5002d9f1-8c1d-4bc4-a8df-cb90bc19fd33","timestamp":"2025-11-11 17:51:33"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 17:51:33"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 17:51:33"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 17:51:34"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 17:51:34"}
+{"level":"info","message":"QR code generated for account 5002d9f1-8c1d-4bc4-a8df-cb90bc19fd33","timestamp":"2025-11-11 17:51:53"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 17:52:03"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 17:52:03"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 17:52:04"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 17:52:04"}
+{"level":"info","message":"QR code generated for account 5002d9f1-8c1d-4bc4-a8df-cb90bc19fd33","timestamp":"2025-11-11 17:52:13"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 17:52:33"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 17:52:33"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 17:52:34"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 17:52:34"}
+{"level":"info","message":"QR code generated for account 5002d9f1-8c1d-4bc4-a8df-cb90bc19fd33","timestamp":"2025-11-11 17:52:34"}
+{"level":"info","message":"QR code generated for account 5002d9f1-8c1d-4bc4-a8df-cb90bc19fd33","timestamp":"2025-11-11 17:52:53"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 17:53:04"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 17:53:04"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 17:53:04"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 17:53:04"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 17:53:09"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 17:53:09"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 17:53:09"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 17:53:09"}
+{"level":"info","message":"POST /api/accounts/5002d9f1-8c1d-4bc4-a8df-cb90bc19fd33/reconnect - ::1","timestamp":"2025-11-11 17:53:12"}
+{"level":"info","message":"POST /api/accounts/5002d9f1-8c1d-4bc4-a8df-cb90bc19fd33/reconnect - ::1","timestamp":"2025-11-11 17:53:15"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 17:53:33"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 17:53:33"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 17:53:33"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 17:53:33"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 17:54:04"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 17:54:04"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 17:54:04"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 17:54:04"}
+{"level":"info","message":"QR code generated for account 5002d9f1-8c1d-4bc4-a8df-cb90bc19fd33","timestamp":"2025-11-11 17:54:05"}
+{"level":"warn","message":"Retrying webhook ab944b2e-c267-4913-8bed-b155b0579fb2 (attempt 1/2)","timestamp":"2025-11-11 17:54:11"}
+{"level":"warn","message":"Retrying webhook ab944b2e-c267-4913-8bed-b155b0579fb2 (attempt 1/2)","timestamp":"2025-11-11 17:54:12"}
+{"level":"warn","message":"Retrying webhook ab944b2e-c267-4913-8bed-b155b0579fb2 (attempt 2/2)","timestamp":"2025-11-11 17:54:13"}
+{"level":"warn","message":"Retrying webhook ab944b2e-c267-4913-8bed-b155b0579fb2 (attempt 2/2)","timestamp":"2025-11-11 17:54:13"}
+{"level":"warn","message":"Retrying batch insert without unknown column: queued_at","timestamp":"2025-11-11 17:54:14"}
+{"level":"info","message":"Successfully flushed 6 messages to database","timestamp":"2025-11-11 17:54:14"}
+{"level":"warn","message":"Retrying batch insert without unknown column: queued_at","timestamp":"2025-11-11 17:54:20"}
+{"level":"info","message":"Successfully flushed 4 messages to database","timestamp":"2025-11-11 17:54:20"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 17:54:34"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 17:54:34"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 17:54:34"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 17:54:34"}
+{"level":"info","message":"🚀 WhatsApp Multi-Automation V2 running on port 3000","timestamp":"2025-11-11 17:54:50"}
+{"level":"info","message":"📱 Dashboard: http://localhost:3000/dashboard","timestamp":"2025-11-11 17:54:50"}
+{"level":"info","message":"🔐 Login: http://localhost:3000/login","timestamp":"2025-11-11 17:54:50"}
+{"level":"info","message":"🌍 Environment: development","timestamp":"2025-11-11 17:54:50"}
+{"level":"info","message":"Initializing WhatsApp Multi-Automation System V2...","timestamp":"2025-11-11 17:54:50"}
+{"level":"info","message":"GET /login - ::1","timestamp":"2025-11-11 17:54:50"}
+{"level":"info","message":"Initializing 3 existing accounts...","timestamp":"2025-11-11 17:54:50"}
+{"level":"info","message":"POST /api/auth/login - ::ffff:127.0.0.1","timestamp":"2025-11-11 17:54:55"}
+{"level":"info","message":"Successful login for user: admin from IP: ::ffff:127.0.0.1","timestamp":"2025-11-11 17:54:55"}
+{"level":"info","message":"Client connected: 09JEj3UX0-hvrgGoAAAC","timestamp":"2025-11-11 17:54:56"}
+{"level":"info","message":"GET /api/accounts - ::ffff:127.0.0.1","timestamp":"2025-11-11 17:54:56"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 17:54:56"}
+{"level":"info","message":"GET /api/accounts - ::ffff:127.0.0.1","timestamp":"2025-11-11 17:54:56"}
+{"level":"info","message":"GET /api/messages - ::ffff:127.0.0.1","timestamp":"2025-11-11 17:54:56"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 17:54:59"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 17:54:59"}
+{"level":"info","message":"Reconnected to existing account: ddfsd (5002d9f1-8c1d-4bc4-a8df-cb90bc19fd33)","timestamp":"2025-11-11 17:55:00"}
+{"level":"info","message":"QR code generated for account 5002d9f1-8c1d-4bc4-a8df-cb90bc19fd33","timestamp":"2025-11-11 17:55:00"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 17:55:03"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 17:55:03"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 17:55:03"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 17:55:03"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 17:55:07"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 17:55:08"}
+{"level":"info","message":"GET /api/accounts/5002d9f1-8c1d-4bc4-a8df-cb90bc19fd33/webhooks - ::1","timestamp":"2025-11-11 17:55:08"}
+{"level":"info","message":"GET /api/accounts/4d986455-c88a-4aff-b77b-45ede3df83a7/webhooks - ::1","timestamp":"2025-11-11 17:55:08"}
+{"level":"info","message":"GET /api/accounts/9ff1fbf2-22a6-4575-8833-4bb36e9feea5/webhooks - ::1","timestamp":"2025-11-11 17:55:08"}
+{"level":"info","message":"Reconnected to existing account: maja nhi aaya (4d986455-c88a-4aff-b77b-45ede3df83a7)","timestamp":"2025-11-11 17:55:09"}
+{"level":"info","message":"WhatsApp client authenticated for account 4d986455-c88a-4aff-b77b-45ede3df83a7","timestamp":"2025-11-11 17:55:09"}
+{"level":"info","message":"Client disconnected: 09JEj3UX0-hvrgGoAAAC","timestamp":"2025-11-11 17:55:09"}
+{"level":"info","message":"Client connected: b8ZngWaQoks4R5r_AAAE","timestamp":"2025-11-11 17:55:09"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 17:55:10"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 17:55:10"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 17:55:10"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 17:55:10"}
+{"level":"info","message":"WhatsApp client ready for account 4d986455-c88a-4aff-b77b-45ede3df83a7 (919649286762)","timestamp":"2025-11-11 17:55:11"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 17:55:11"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 17:55:11"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 17:55:16"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 17:55:16"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 17:55:16"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 17:55:16"}
+{"level":"info","message":"Reconnected to existing account: aaa (9ff1fbf2-22a6-4575-8833-4bb36e9feea5)","timestamp":"2025-11-11 17:55:17"}
+{"level":"info","message":"Finished initializing existing accounts","timestamp":"2025-11-11 17:55:17"}
+{"level":"info","message":"System initialized successfully!","timestamp":"2025-11-11 17:55:17"}
+{"level":"info","message":"WhatsApp client authenticated for account 9ff1fbf2-22a6-4575-8833-4bb36e9feea5","timestamp":"2025-11-11 17:55:18"}
+{"level":"info","message":"WhatsApp client ready for account 9ff1fbf2-22a6-4575-8833-4bb36e9feea5 (918005780278)","timestamp":"2025-11-11 17:55:19"}
+{"level":"info","message":"Client disconnected: b8ZngWaQoks4R5r_AAAE","timestamp":"2025-11-11 17:55:28"}
+{"level":"info","message":"QR code generated for account 5002d9f1-8c1d-4bc4-a8df-cb90bc19fd33","timestamp":"2025-11-11 17:56:00"}
+{"level":"info","message":"QR code generated for account 5002d9f1-8c1d-4bc4-a8df-cb90bc19fd33","timestamp":"2025-11-11 17:56:21"}
+{"level":"info","message":"QR code generated for account 5002d9f1-8c1d-4bc4-a8df-cb90bc19fd33","timestamp":"2025-11-11 17:56:39"}
+{"level":"info","message":"QR code generated for account 5002d9f1-8c1d-4bc4-a8df-cb90bc19fd33","timestamp":"2025-11-11 17:56:59"}
+{"level":"info","message":"QR code generated for account 5002d9f1-8c1d-4bc4-a8df-cb90bc19fd33","timestamp":"2025-11-11 17:57:20"}
+{"level":"info","message":"🚀 WhatsApp Multi-Automation V2 running on port 3000","timestamp":"2025-11-11 17:58:23"}
+{"level":"info","message":"📱 Dashboard: http://localhost:3000/dashboard","timestamp":"2025-11-11 17:58:23"}
+{"level":"info","message":"🔐 Login: http://localhost:3000/login","timestamp":"2025-11-11 17:58:23"}
+{"level":"info","message":"🌍 Environment: development","timestamp":"2025-11-11 17:58:23"}
+{"level":"info","message":"Initializing WhatsApp Multi-Automation System V2...","timestamp":"2025-11-11 17:58:23"}
+{"level":"info","message":"Client connected: WbOdTr56LDgVFyaDAAAB","timestamp":"2025-11-11 17:58:24"}
+{"level":"info","message":"Initializing 3 existing accounts...","timestamp":"2025-11-11 17:58:24"}
+{"level":"info","message":"Reconnected to existing account: ddfsd (5002d9f1-8c1d-4bc4-a8df-cb90bc19fd33)","timestamp":"2025-11-11 17:58:33"}
+{"level":"info","message":"QR code generated for account 5002d9f1-8c1d-4bc4-a8df-cb90bc19fd33","timestamp":"2025-11-11 17:58:33"}
+{"level":"info","message":"POST /api/auth/login - ::1","timestamp":"2025-11-11 17:58:39"}
+{"level":"info","message":"Successful login for user: admin from IP: ::1","timestamp":"2025-11-11 17:58:39"}
+{"level":"info","message":"Reconnected to existing account: maja nhi aaya (4d986455-c88a-4aff-b77b-45ede3df83a7)","timestamp":"2025-11-11 17:58:40"}
+{"level":"info","message":"Client connected: g0Mn7tJ5fhbJ1yMoAAAD","timestamp":"2025-11-11 17:58:41"}
+{"level":"info","message":"WhatsApp client authenticated for account 4d986455-c88a-4aff-b77b-45ede3df83a7","timestamp":"2025-11-11 17:58:41"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 17:58:41"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 17:58:41"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 17:58:41"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 17:58:41"}
+{"level":"info","message":"WhatsApp client ready for account 4d986455-c88a-4aff-b77b-45ede3df83a7 (919649286762)","timestamp":"2025-11-11 17:58:42"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 17:58:45"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 17:58:45"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 17:58:47"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 17:58:47"}
+{"level":"info","message":"Reconnected to existing account: aaa (9ff1fbf2-22a6-4575-8833-4bb36e9feea5)","timestamp":"2025-11-11 17:58:49"}
+{"level":"info","message":"Finished initializing existing accounts","timestamp":"2025-11-11 17:58:49"}
+{"level":"info","message":"System initialized successfully!","timestamp":"2025-11-11 17:58:49"}
+{"level":"info","message":"WhatsApp client authenticated for account 9ff1fbf2-22a6-4575-8833-4bb36e9feea5","timestamp":"2025-11-11 17:58:50"}
+{"level":"info","message":"WhatsApp client ready for account 9ff1fbf2-22a6-4575-8833-4bb36e9feea5 (918005780278)","timestamp":"2025-11-11 17:58:51"}
+{"level":"info","message":"Client disconnected: WbOdTr56LDgVFyaDAAAB","timestamp":"2025-11-11 17:59:09"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 17:59:11"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 17:59:11"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 17:59:11"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 17:59:11"}
+{"level":"info","message":"QR code generated for account 5002d9f1-8c1d-4bc4-a8df-cb90bc19fd33","timestamp":"2025-11-11 17:59:33"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 17:59:41"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 17:59:41"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 17:59:41"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 17:59:41"}
+{"level":"info","message":"QR code generated for account 5002d9f1-8c1d-4bc4-a8df-cb90bc19fd33","timestamp":"2025-11-11 17:59:53"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 18:00:12"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 18:00:12"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 18:00:12"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 18:00:12"}
+{"level":"info","message":"QR code generated for account 5002d9f1-8c1d-4bc4-a8df-cb90bc19fd33","timestamp":"2025-11-11 18:00:13"}
+{"level":"info","message":"🚀 WhatsApp Multi-Automation V2 running on port 3000","timestamp":"2025-11-11 18:00:32"}
+{"level":"info","message":"📱 Dashboard: http://localhost:3000/dashboard","timestamp":"2025-11-11 18:00:32"}
+{"level":"info","message":"🔐 Login: http://localhost:3000/login","timestamp":"2025-11-11 18:00:32"}
+{"level":"info","message":"🌍 Environment: development","timestamp":"2025-11-11 18:00:32"}
+{"level":"info","message":"Initializing WhatsApp Multi-Automation System V2...","timestamp":"2025-11-11 18:00:32"}
+{"level":"info","message":"Initializing 3 existing accounts...","timestamp":"2025-11-11 18:00:33"}
+{"level":"info","message":"Client connected: 1IHloT_t6g6BDVKqAAAB","timestamp":"2025-11-11 18:00:34"}
+{"level":"info","message":"Client disconnected: 1IHloT_t6g6BDVKqAAAB","timestamp":"2025-11-11 18:00:36"}
+{"level":"info","message":"Reconnected to existing account: ddfsd (5002d9f1-8c1d-4bc4-a8df-cb90bc19fd33)","timestamp":"2025-11-11 18:00:40"}
+{"level":"info","message":"QR code generated for account 5002d9f1-8c1d-4bc4-a8df-cb90bc19fd33","timestamp":"2025-11-11 18:00:40"}
+{"level":"info","message":"POST /api/auth/login - ::1","timestamp":"2025-11-11 18:00:42"}
+{"level":"info","message":"Successful login for user: admin from IP: ::1","timestamp":"2025-11-11 18:00:42"}
+{"level":"info","message":"Client connected: kB_N_xfwQodgEb8fAAAD","timestamp":"2025-11-11 18:00:43"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 18:00:44"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 18:00:44"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 18:00:44"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 18:00:44"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 18:00:46"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 18:00:46"}
+{"level":"info","message":"Reconnected to existing account: maja nhi aaya (4d986455-c88a-4aff-b77b-45ede3df83a7)","timestamp":"2025-11-11 18:00:48"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 18:00:48"}
+{"level":"info","message":"WhatsApp client authenticated for account 4d986455-c88a-4aff-b77b-45ede3df83a7","timestamp":"2025-11-11 18:00:48"}
+{"level":"info","message":"Client disconnected: kB_N_xfwQodgEb8fAAAD","timestamp":"2025-11-11 18:00:48"}
+{"level":"info","message":"Client connected: --LhTFuzW4rLsE25AAAF","timestamp":"2025-11-11 18:00:48"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 18:00:48"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 18:00:48"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 18:00:48"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 18:00:48"}
+{"level":"info","message":"WhatsApp client ready for account 4d986455-c88a-4aff-b77b-45ede3df83a7 (919649286762)","timestamp":"2025-11-11 18:00:49"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 18:00:50"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 18:00:50"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 18:00:51"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 18:00:51"}
+{"level":"info","message":"Reconnected to existing account: aaa (9ff1fbf2-22a6-4575-8833-4bb36e9feea5)","timestamp":"2025-11-11 18:00:55"}
+{"level":"info","message":"Finished initializing existing accounts","timestamp":"2025-11-11 18:00:55"}
+{"level":"info","message":"System initialized successfully!","timestamp":"2025-11-11 18:00:55"}
+{"level":"info","message":"WhatsApp client authenticated for account 9ff1fbf2-22a6-4575-8833-4bb36e9feea5","timestamp":"2025-11-11 18:00:56"}
+{"level":"info","message":"WhatsApp client ready for account 9ff1fbf2-22a6-4575-8833-4bb36e9feea5 (918005780278)","timestamp":"2025-11-11 18:00:57"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 18:01:19"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 18:01:19"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 18:01:19"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 18:01:19"}
+{"level":"info","message":"QR code generated for account 5002d9f1-8c1d-4bc4-a8df-cb90bc19fd33","timestamp":"2025-11-11 18:01:40"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 18:01:48"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 18:01:48"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 18:01:49"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 18:01:49"}
+{"level":"info","message":"QR code generated for account 5002d9f1-8c1d-4bc4-a8df-cb90bc19fd33","timestamp":"2025-11-11 18:02:00"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 18:02:18"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 18:02:18"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 18:02:19"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 18:02:19"}
+{"level":"info","message":"QR code generated for account 5002d9f1-8c1d-4bc4-a8df-cb90bc19fd33","timestamp":"2025-11-11 18:02:20"}
+{"level":"info","message":"QR code generated for account 5002d9f1-8c1d-4bc4-a8df-cb90bc19fd33","timestamp":"2025-11-11 18:02:40"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 18:02:49"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 18:02:49"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 18:02:49"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 18:02:49"}
+{"level":"info","message":"QR code generated for account 5002d9f1-8c1d-4bc4-a8df-cb90bc19fd33","timestamp":"2025-11-11 18:03:00"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 18:03:19"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 18:03:19"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 18:03:19"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 18:03:19"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 18:03:48"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 18:03:48"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 18:03:48"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 18:03:48"}
+{"level":"info","message":"QR code generated for account 5002d9f1-8c1d-4bc4-a8df-cb90bc19fd33","timestamp":"2025-11-11 18:04:12"}
+{"level":"info","message":"🚀 WhatsApp Multi-Automation V2 running on port 3000","timestamp":"2025-11-11 18:04:21"}
+{"level":"info","message":"📱 Dashboard: http://localhost:3000/dashboard","timestamp":"2025-11-11 18:04:21"}
+{"level":"info","message":"🔐 Login: http://localhost:3000/login","timestamp":"2025-11-11 18:04:21"}
+{"level":"info","message":"🌍 Environment: development","timestamp":"2025-11-11 18:04:21"}
+{"level":"info","message":"Initializing WhatsApp Multi-Automation System V2...","timestamp":"2025-11-11 18:04:21"}
+{"level":"info","message":"Initializing 3 existing accounts...","timestamp":"2025-11-11 18:04:21"}
+{"level":"info","message":"Client connected: HDpGjDM0hyVbM0dwAAAB","timestamp":"2025-11-11 18:04:21"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 18:04:22"}
+{"level":"warn","message":"Unauthorized API access attempt: GET /api/accounts from ::1","timestamp":"2025-11-11 18:04:22"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 18:04:22"}
+{"level":"warn","message":"Unauthorized API access attempt: GET /api/messages from ::1","timestamp":"2025-11-11 18:04:22"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 18:04:22"}
+{"level":"warn","message":"Unauthorized API access attempt: GET /api/accounts from ::1","timestamp":"2025-11-11 18:04:22"}
+{"level":"info","message":"Client disconnected: HDpGjDM0hyVbM0dwAAAB","timestamp":"2025-11-11 18:04:23"}
+{"level":"info","message":"GET /login - ::1","timestamp":"2025-11-11 18:04:25"}
+{"level":"info","message":"Reconnected to existing account: ddfsd (5002d9f1-8c1d-4bc4-a8df-cb90bc19fd33)","timestamp":"2025-11-11 18:04:29"}
+{"level":"info","message":"QR code generated for account 5002d9f1-8c1d-4bc4-a8df-cb90bc19fd33","timestamp":"2025-11-11 18:04:30"}
+{"level":"info","message":"POST /api/auth/login - ::1","timestamp":"2025-11-11 18:04:30"}
+{"level":"info","message":"Successful login for user: admin from IP: ::1","timestamp":"2025-11-11 18:04:30"}
+{"level":"info","message":"Client connected: _KLbqtfukYtmnGOyAAAD","timestamp":"2025-11-11 18:04:31"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 18:04:31"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 18:04:31"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 18:04:32"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 18:04:32"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 18:04:34"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 18:04:34"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 18:04:35"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 18:04:35"}
+{"level":"info","message":"GET /api/accounts/5002d9f1-8c1d-4bc4-a8df-cb90bc19fd33/webhooks - ::1","timestamp":"2025-11-11 18:04:35"}
+{"level":"info","message":"GET /api/accounts/4d986455-c88a-4aff-b77b-45ede3df83a7/webhooks - ::1","timestamp":"2025-11-11 18:04:36"}
+{"level":"info","message":"GET /api/accounts/9ff1fbf2-22a6-4575-8833-4bb36e9feea5/webhooks - ::1","timestamp":"2025-11-11 18:04:36"}
+{"level":"info","message":"Client disconnected: _KLbqtfukYtmnGOyAAAD","timestamp":"2025-11-11 18:04:36"}
+{"level":"info","message":"Client connected: F_pomh6p4I4dNXQrAAAF","timestamp":"2025-11-11 18:04:36"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 18:04:36"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 18:04:36"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 18:04:36"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 18:04:36"}
+{"level":"info","message":"Reconnected to existing account: maja nhi aaya (4d986455-c88a-4aff-b77b-45ede3df83a7)","timestamp":"2025-11-11 18:04:37"}
+{"level":"info","message":"WhatsApp client authenticated for account 4d986455-c88a-4aff-b77b-45ede3df83a7","timestamp":"2025-11-11 18:04:38"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 18:04:38"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 18:04:38"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 18:04:39"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 18:04:39"}
+{"level":"info","message":"WhatsApp client ready for account 4d986455-c88a-4aff-b77b-45ede3df83a7 (919649286762)","timestamp":"2025-11-11 18:04:39"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 18:04:39"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 18:04:40"}
+{"level":"info","message":"GET /api/accounts/5002d9f1-8c1d-4bc4-a8df-cb90bc19fd33/webhooks - ::1","timestamp":"2025-11-11 18:04:40"}
+{"level":"info","message":"GET /api/accounts/4d986455-c88a-4aff-b77b-45ede3df83a7/webhooks - ::1","timestamp":"2025-11-11 18:04:40"}
+{"level":"info","message":"GET /api/accounts/9ff1fbf2-22a6-4575-8833-4bb36e9feea5/webhooks - ::1","timestamp":"2025-11-11 18:04:40"}
+{"level":"info","message":"Client disconnected: F_pomh6p4I4dNXQrAAAF","timestamp":"2025-11-11 18:04:40"}
+{"level":"info","message":"Client connected: RSIGcxTdV-zoUJ-gAAAH","timestamp":"2025-11-11 18:04:40"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 18:04:41"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 18:04:41"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 18:04:41"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 18:04:41"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 18:04:41"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 18:04:41"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 18:04:41"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 18:04:41"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 18:04:42"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 18:04:42"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 18:04:42"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 18:04:42"}
+{"level":"info","message":"Reconnected to existing account: aaa (9ff1fbf2-22a6-4575-8833-4bb36e9feea5)","timestamp":"2025-11-11 18:04:45"}
+{"level":"info","message":"Finished initializing existing accounts","timestamp":"2025-11-11 18:04:45"}
+{"level":"info","message":"System initialized successfully!","timestamp":"2025-11-11 18:04:45"}
+{"level":"info","message":"WhatsApp client authenticated for account 9ff1fbf2-22a6-4575-8833-4bb36e9feea5","timestamp":"2025-11-11 18:04:46"}
+{"level":"info","message":"WhatsApp client ready for account 9ff1fbf2-22a6-4575-8833-4bb36e9feea5 (918005780278)","timestamp":"2025-11-11 18:04:48"}
+{"level":"info","message":"GET /.well-known/appspecific/com.chrome.devtools.json - ::1","timestamp":"2025-11-11 18:04:57"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 18:05:10"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 18:05:10"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 18:05:11"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 18:05:11"}
+{"level":"info","message":"QR code generated for account 5002d9f1-8c1d-4bc4-a8df-cb90bc19fd33","timestamp":"2025-11-11 18:05:29"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 18:05:40"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 18:05:40"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 18:05:42"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 18:05:42"}
+{"level":"info","message":"QR code generated for account 5002d9f1-8c1d-4bc4-a8df-cb90bc19fd33","timestamp":"2025-11-11 18:05:49"}
+{"level":"info","message":"QR code generated for account 5002d9f1-8c1d-4bc4-a8df-cb90bc19fd33","timestamp":"2025-11-11 18:06:09"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 18:06:10"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 18:06:10"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 18:06:11"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 18:06:11"}
+{"level":"info","message":"QR code generated for account 5002d9f1-8c1d-4bc4-a8df-cb90bc19fd33","timestamp":"2025-11-11 18:06:29"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 18:06:40"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 18:06:40"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 18:06:41"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 18:06:41"}
+{"level":"info","message":"QR code generated for account 5002d9f1-8c1d-4bc4-a8df-cb90bc19fd33","timestamp":"2025-11-11 18:06:49"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 18:07:11"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 18:07:11"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 18:07:11"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 18:07:11"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 18:07:40"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 18:07:40"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 18:07:40"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 18:07:40"}
+{"level":"info","message":"QR code generated for account 5002d9f1-8c1d-4bc4-a8df-cb90bc19fd33","timestamp":"2025-11-11 18:08:01"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 18:08:17"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 18:08:17"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 18:08:18"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 18:08:18"}
+{"level":"info","message":"QR code generated for account 5002d9f1-8c1d-4bc4-a8df-cb90bc19fd33","timestamp":"2025-11-11 18:09:00"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 18:09:17"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 18:09:17"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 18:09:18"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 18:09:18"}
+{"level":"info","message":"QR code generated for account 5002d9f1-8c1d-4bc4-a8df-cb90bc19fd33","timestamp":"2025-11-11 18:09:20"}
+{"level":"info","message":"QR code generated for account 5002d9f1-8c1d-4bc4-a8df-cb90bc19fd33","timestamp":"2025-11-11 18:09:40"}
+{"level":"info","message":"QR code generated for account 5002d9f1-8c1d-4bc4-a8df-cb90bc19fd33","timestamp":"2025-11-11 18:10:01"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 18:10:17"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 18:10:17"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 18:10:18"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 18:10:18"}
+{"level":"info","message":"QR code generated for account 5002d9f1-8c1d-4bc4-a8df-cb90bc19fd33","timestamp":"2025-11-11 18:10:20"}
+{"level":"info","message":"🚀 WhatsApp Multi-Automation V2 running on port 3000","timestamp":"2025-11-11 18:11:01"}
+{"level":"info","message":"📱 Dashboard: http://localhost:3000/dashboard","timestamp":"2025-11-11 18:11:01"}
+{"level":"info","message":"🔐 Login: http://localhost:3000/login","timestamp":"2025-11-11 18:11:01"}
+{"level":"info","message":"🌍 Environment: development","timestamp":"2025-11-11 18:11:01"}
+{"level":"info","message":"Initializing WhatsApp Multi-Automation System V2...","timestamp":"2025-11-11 18:11:01"}
+{"level":"info","message":"Initializing 3 existing accounts...","timestamp":"2025-11-11 18:11:01"}
+{"level":"info","message":"Client connected: 6qHOak_o9P2FoaVGAAAB","timestamp":"2025-11-11 18:11:01"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 18:11:02"}
+{"level":"warn","message":"Unauthorized API access attempt: GET /api/accounts from ::1","timestamp":"2025-11-11 18:11:02"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 18:11:02"}
+{"level":"warn","message":"Unauthorized API access attempt: GET /api/messages from ::1","timestamp":"2025-11-11 18:11:02"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 18:11:02"}
+{"level":"warn","message":"Unauthorized API access attempt: GET /api/accounts from ::1","timestamp":"2025-11-11 18:11:02"}
+{"level":"info","message":"Client disconnected: 6qHOak_o9P2FoaVGAAAB","timestamp":"2025-11-11 18:11:04"}
+{"level":"info","message":"GET /.well-known/appspecific/com.chrome.devtools.json - ::1","timestamp":"2025-11-11 18:11:04"}
+{"level":"info","message":"GET /.well-known/appspecific/com.chrome.devtools.json - ::1","timestamp":"2025-11-11 18:11:04"}
+{"level":"info","message":"GET /login - ::1","timestamp":"2025-11-11 18:11:04"}
+{"level":"info","message":"GET /.well-known/appspecific/com.chrome.devtools.json - ::1","timestamp":"2025-11-11 18:11:04"}
+{"level":"info","message":"Reconnected to existing account: ddfsd (5002d9f1-8c1d-4bc4-a8df-cb90bc19fd33)","timestamp":"2025-11-11 18:11:10"}
+{"level":"info","message":"QR code generated for account 5002d9f1-8c1d-4bc4-a8df-cb90bc19fd33","timestamp":"2025-11-11 18:11:10"}
+{"level":"info","message":"POST /api/auth/login - ::1","timestamp":"2025-11-11 18:11:14"}
+{"level":"info","message":"Successful login for user: admin from IP: ::1","timestamp":"2025-11-11 18:11:14"}
+{"level":"info","message":"GET /.well-known/appspecific/com.chrome.devtools.json - ::1","timestamp":"2025-11-11 18:11:16"}
+{"level":"info","message":"GET /js/chart.umd.js.map - ::1","timestamp":"2025-11-11 18:11:16"}
+{"level":"info","message":"Client connected: 9Q-kSKYa7xuZl2vWAAAD","timestamp":"2025-11-11 18:11:16"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 18:11:16"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 18:11:16"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 18:11:16"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 18:11:16"}
+{"level":"info","message":"Reconnected to existing account: maja nhi aaya (4d986455-c88a-4aff-b77b-45ede3df83a7)","timestamp":"2025-11-11 18:11:18"}
+{"level":"info","message":"WhatsApp client authenticated for account 4d986455-c88a-4aff-b77b-45ede3df83a7","timestamp":"2025-11-11 18:11:19"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 18:11:20"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 18:11:20"}
+{"level":"info","message":"WhatsApp client ready for account 4d986455-c88a-4aff-b77b-45ede3df83a7 (919649286762)","timestamp":"2025-11-11 18:11:20"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 18:11:22"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 18:11:23"}
+{"level":"info","message":"Reconnected to existing account: aaa (9ff1fbf2-22a6-4575-8833-4bb36e9feea5)","timestamp":"2025-11-11 18:11:26"}
+{"level":"info","message":"Finished initializing existing accounts","timestamp":"2025-11-11 18:11:26"}
+{"level":"info","message":"System initialized successfully!","timestamp":"2025-11-11 18:11:26"}
+{"level":"info","message":"WhatsApp client authenticated for account 9ff1fbf2-22a6-4575-8833-4bb36e9feea5","timestamp":"2025-11-11 18:11:27"}
+{"level":"info","message":"WhatsApp client ready for account 9ff1fbf2-22a6-4575-8833-4bb36e9feea5 (918005780278)","timestamp":"2025-11-11 18:11:28"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 18:11:46"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 18:11:46"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 18:11:47"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 18:11:47"}
+{"level":"info","message":"QR code generated for account 5002d9f1-8c1d-4bc4-a8df-cb90bc19fd33","timestamp":"2025-11-11 18:12:10"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 18:12:16"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 18:12:16"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 18:12:16"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 18:12:16"}
+{"level":"info","message":"QR code generated for account 5002d9f1-8c1d-4bc4-a8df-cb90bc19fd33","timestamp":"2025-11-11 18:12:30"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 18:12:46"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 18:12:46"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 18:12:46"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 18:12:46"}
+{"level":"info","message":"QR code generated for account 5002d9f1-8c1d-4bc4-a8df-cb90bc19fd33","timestamp":"2025-11-11 18:12:50"}
+{"level":"info","message":"QR code generated for account 5002d9f1-8c1d-4bc4-a8df-cb90bc19fd33","timestamp":"2025-11-11 18:13:10"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 18:13:16"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 18:13:16"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 18:13:16"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 18:13:16"}
+{"level":"info","message":"QR code generated for account 5002d9f1-8c1d-4bc4-a8df-cb90bc19fd33","timestamp":"2025-11-11 18:13:30"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 18:13:46"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 18:13:46"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 18:13:46"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 18:13:46"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 18:14:16"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 18:14:16"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 18:14:16"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 18:14:16"}
+{"level":"info","message":"QR code generated for account 5002d9f1-8c1d-4bc4-a8df-cb90bc19fd33","timestamp":"2025-11-11 18:14:42"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 18:14:46"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 18:14:46"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 18:14:46"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 18:14:46"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 18:15:16"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 18:15:16"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 18:15:16"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 18:15:16"}
+{"level":"info","message":"Client disconnected: 9Q-kSKYa7xuZl2vWAAAD","timestamp":"2025-11-11 18:15:18"}
+{"level":"info","message":"Client connected: SIK3sLrNKPqfIz-SAAAF","timestamp":"2025-11-11 18:15:19"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 18:15:19"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 18:15:19"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 18:15:19"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 18:15:19"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 18:15:21"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 18:15:21"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 18:15:23"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 18:15:23"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 18:15:23"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 18:15:23"}
+{"level":"info","message":"QR code generated for account 5002d9f1-8c1d-4bc4-a8df-cb90bc19fd33","timestamp":"2025-11-11 18:15:42"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 18:15:49"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 18:15:49"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 18:15:49"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 18:15:49"}
+{"level":"info","message":"QR code generated for account 5002d9f1-8c1d-4bc4-a8df-cb90bc19fd33","timestamp":"2025-11-11 18:16:02"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 18:16:17"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 18:16:19"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 18:16:19"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 18:16:19"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 18:16:19"}
+{"level":"info","message":"Client disconnected: SIK3sLrNKPqfIz-SAAAF","timestamp":"2025-11-11 18:16:20"}
+{"level":"info","message":"Client connected: 6_uEmW1wtA-CcTSbAAAH","timestamp":"2025-11-11 18:16:20"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 18:16:20"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 18:16:20"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 18:16:20"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 18:16:20"}
+{"level":"info","message":"QR code generated for account 5002d9f1-8c1d-4bc4-a8df-cb90bc19fd33","timestamp":"2025-11-11 18:16:21"}
+{"level":"info","message":"DELETE /api/accounts/5002d9f1-8c1d-4bc4-a8df-cb90bc19fd33 - ::1","timestamp":"2025-11-11 18:16:25"}
+{"level":"info","message":"Account deleted: 5002d9f1-8c1d-4bc4-a8df-cb90bc19fd33","timestamp":"2025-11-11 18:16:25"}
+{"level":"info","message":"Account deleted: 5002d9f1-8c1d-4bc4-a8df-cb90bc19fd33","timestamp":"2025-11-11 18:16:25"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 18:16:25"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 18:16:26"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 18:16:26"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 18:16:51"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 18:16:51"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 18:16:51"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 18:16:51"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 18:17:20"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 18:17:20"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 18:17:20"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 18:17:21"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 18:17:51"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 18:17:51"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 18:17:52"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 18:17:52"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 18:18:20"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 18:18:20"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 18:18:20"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 18:18:20"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 18:18:51"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 18:18:51"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 18:18:51"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 18:18:51"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 18:19:20"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 18:19:20"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 18:19:21"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 18:19:21"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 18:20:13"}
+{"level":"info","message":"GET /api/accounts - ::1","timestamp":"2025-11-11 18:20:13"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 18:20:13"}
+{"level":"info","message":"GET /api/messages - ::1","timestamp":"2025-11-11 18:20:13"}

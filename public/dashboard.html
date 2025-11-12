@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - WhatsApp Multi-Automation V2</title>
+    <link rel="stylesheet" href="/css/dashboard.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Animated Background -->
+    <div class="background-animation">
+        <div class="grid-lines"></div>
+        <div class="particles" id="particles"></div>
+    </div>
+
+    <div class="dashboard-container">
+        <!-- Futuristic Sidebar -->
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <div class="logo">
+                    <div class="logo-icon">
+                        <i class="fab fa-whatsapp"></i>
+                    </div>
+                    <h2>WA<span class="text-glow">Multi</span></h2>
+                </div>
+            </div>
+
+            <nav class="sidebar-nav">
+                <a href="#" class="nav-link active" data-view="dashboard">
+                    <span class="nav-icon"><i class="fas fa-dashboard"></i></span>
+                    <span class="nav-text">Dashboard</span>
+                    <span class="nav-indicator"></span>
+                </a>
+                <a href="#" class="nav-link" data-view="accounts">
+                    <span class="nav-icon"><i class="fas fa-users"></i></span>
+                    <span class="nav-text">Accounts</span>
+                    <span class="nav-indicator"></span>
+                </a>
+                <a href="#" class="nav-link" data-view="webhooks">
+                    <span class="nav-icon"><i class="fas fa-link"></i></span>
+                    <span class="nav-text">Webhooks</span>
+                    <span class="nav-indicator"></span>
+                </a>
+                <a href="#" class="nav-link" data-view="messages">
+                    <span class="nav-icon"><i class="fas fa-comments"></i></span>
+                    <span class="nav-text">Messages</span>
+                    <span class="nav-indicator"></span>
+                </a>
+                <a href="#" class="nav-link" data-view="analytics">
+                    <span class="nav-icon"><i class="fas fa-chart-line"></i></span>
+                    <span class="nav-text">Analytics</span>
+                    <span class="nav-indicator"></span>
+                </a>
+            </nav>
+
+            <div class="sidebar-footer">
+                <div class="system-status">
+                    <div class="status-indicator"></div>
+                    <span>System Online</span>
+                </div>
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Top Bar -->
+            <header class="topbar">
+                <div class="topbar-left">
+                    <button class="btn-icon" id="menuToggle">
+                        <i class="fas fa-bars"></i>
+                    </button>
+                    <h1 class="page-title">Dashboard</h1>
+                </div>
+
+                <div class="topbar-right">
+                    <div class="search-box">
+                        <i class="fas fa-search"></i>
+                        <input type="text" id="accountSearch" placeholder="Search accounts...">
+                        <button id="clearSearch" style="display: none; background: none; border: none; color: var(--text-secondary); cursor: pointer; padding: 5px;" title="Clear search">
+                            <i class="fas fa-times"></i>
+                        </button>
+                    </div>
+
+                    <button class="btn-icon notification-btn">
+                        <i class="fas fa-bell"></i>
+                        <span class="notification-badge">3</span>
+                    </button>
+
+                    <div class="user-menu">
+                        <div class="user-avatar">
+                            <i class="fas fa-user"></i>
+                        </div>
+                        <div class="user-info">
+                            <div class="user-name" id="userName">Admin</div>
+                            <div class="user-role">Administrator</div>
+                        </div>
+                        <button class="btn-neon" id="logoutBtn">
+                            <i class="fas fa-sign-out-alt"></i> Logout
+                        </button>
+                    </div>
+                </div>
+            </header>
+
+            <!-- Alert Container -->
+            <div id="alertContainer"></div>
+
+            <!-- Content Area -->
+            <div class="content-wrapper" id="mainContent">
+                <!-- Stats Grid -->
+                <div class="stats-grid" id="statsGrid">
+                    <div class="stat-card cyber-card">
+                        <div class="stat-icon">
+                            <i class="fas fa-users"></i>
+                        </div>
+                        <div class="stat-details">
+                            <div class="stat-value" data-stat="totalAccounts">0</div>
+                            <div class="stat-label">Total Accounts</div>
+                        </div>
+                        <div class="stat-chart">
+                            <canvas id="chart1"></canvas>
+                        </div>
+                    </div>
+
+                    <div class="stat-card cyber-card">
+                        <div class="stat-icon active">
+                            <i class="fas fa-check-circle"></i>
+                        </div>
+                        <div class="stat-details">
+                            <div class="stat-value" data-stat="activeAccounts">0</div>
+                            <div class="stat-label">Active Accounts</div>
+                        </div>
+                        <div class="stat-chart">
+                            <canvas id="chart2"></canvas>
+                        </div>
+                    </div>
+
+                    <div class="stat-card cyber-card">
+                        <div class="stat-icon messages">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div class="stat-details">
+                            <div class="stat-value" data-stat="totalMessages">0</div>
+                            <div class="stat-label">Total Messages</div>
+                        </div>
+                        <div class="stat-chart">
+                            <canvas id="chart3"></canvas>
+                        </div>
+                    </div>
+
+                    <div class="stat-card cyber-card">
+                        <div class="stat-icon success">
+                            <i class="fas fa-chart-line"></i>
+                        </div>
+                        <div class="stat-details">
+                            <div class="stat-value" data-stat="successRate">0%</div>
+                            <div class="stat-label">Success Rate</div>
+                        </div>
+                        <div class="stat-chart">
+                            <canvas id="chart4"></canvas>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Accounts Table -->
+                <div class="cyber-card table-card">
+                    <div class="card-header">
+                        <div>
+                            <h2 class="card-title">WhatsApp Accounts</h2>
+                            <p class="card-subtitle">Manage your connected accounts · Click webhook icon (🔗) to setup webhooks</p>
+                        </div>
+                        <div style="display: flex; gap: 10px;">
+                            <button class="btn-cyber" id="sendMessageBtn">
+                                <span class="btn-content">
+                                    <i class="fas fa-paper-plane"></i> Send Message
+                                </span>
+                                <span class="btn-glow"></span>
+                            </button>
+                            <button class="btn-cyber" id="createAccountBtn">
+                                <span class="btn-content">
+                                    <i class="fas fa-plus"></i> Add Account
+                                </span>
+                                <span class="btn-glow"></span>
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="table-wrapper">
+                        <table class="cyber-table">
+                            <thead>
+                                <tr>
+                                    <th>Account</th>
+                                    <th>Account ID</th>
+                                    <th>Status</th>
+                                    <th>Created</th>
+                                    <th title="QR Code · Reconnect · Webhooks · Delete">Actions</th>
+                                </tr>
+                            </thead>
+                            <tbody id="accountsTableBody">
+                                <tr class="empty-state">
+                                    <td colspan="5">
+                                        <div class="empty-icon">
+                                            <i class="fas fa-users"></i>
+                                        </div>
+                                        <p>No accounts found</p>
+                                    </td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+
+                <!-- Recent Activity -->
+                <div class="cyber-card">
+                    <div class="card-header">
+                        <h2 class="card-title">Recent Activity</h2>
+                    </div>
+                    <div id="recentMessages" class="activity-list">
+                        <div class="empty-state">
+                            <i class="fas fa-comments"></i>
+                            <p>No recent activity</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <!-- Modals -->
+    <!-- Create Account Modal -->
+    <div class="modal" id="createAccountModal">
+        <div class="modal-backdrop"></div>
+        <div class="modal-dialog cyber-card">
+            <div class="modal-header">
+                <h3>Create New Account</h3>
+                <button class="btn-close modal-close">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            <form id="createAccountForm">
+                <div class="modal-body">
+                    <div class="form-group">
+                        <label>Account Name</label>
+                        <input type="text" id="accountName" name="name" class="cyber-input" required placeholder="Enter account name">
+                    </div>
+                    <div class="form-group">
+                        <label>Description (Optional)</label>
+                        <textarea id="accountDescription" name="description" class="cyber-input" rows="3" placeholder="Optional description"></textarea>
+                    </div>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn-secondary modal-close">Cancel</button>
+                    <button type="submit" class="btn-cyber">
+                        <span class="btn-content"><i class="fas fa-plus"></i> Create</span>
+                        <span class="btn-glow"></span>
+                    </button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- QR Modal -->
+    <div class="modal" id="qrModal">
+        <div class="modal-backdrop"></div>
+        <div class="modal-dialog cyber-card">
+            <div class="modal-header">
+                <h3>Scan QR Code</h3>
+                <button class="btn-close modal-close">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            <div class="modal-body">
+                <p style="text-align: center; margin-bottom: 20px;">
+                    Account: <strong id="qrAccountId"></strong>
+                </p>
+                <div id="qrCode" style="text-align: center;">
+                    <div class="qr-container">
+                        <img id="qrCodeImage" alt="QR Code" style="display: none;">
+                        <div class="scanning-effect"></div>
+                    </div>
+                </div>
+                <p class="text-center" style="margin-top: 20px; color: var(--text-secondary);">
+                    Open WhatsApp on your phone and scan this code
+                </p>
+            </div>
+            <div class="modal-footer">
+                <button class="btn-secondary modal-close">Close</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Send Message Modal -->
+    <div class="modal" id="sendMessageModal">
+        <div class="modal-backdrop"></div>
+        <div class="modal-dialog cyber-card large">
+            <div class="modal-header">
+                <h3>Send Message</h3>
+                <button class="btn-close modal-close">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            <form id="sendMessageForm">
+                <div class="modal-body">
+                    <div class="form-group">
+                        <label>Select Account</label>
+                        <select id="messageAccountId" class="cyber-input" required>
+                            <option value="">Loading accounts...</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label>Recipient Number</label>
+                        <input type="text" id="messageRecipient" class="cyber-input" required placeholder="1234567890 or 911234567890 or 911234567890@c.us">
+                        <small style="color: var(--text-secondary); font-size: 12px;">Any format works: 1234567890, 911234567890, or 911234567890@c.us</small>
+                    </div>
+                    <div class="form-group">
+                        <label>Message</label>
+                        <textarea id="messageText" class="cyber-input" rows="4" placeholder="Type your message here..."></textarea>
+                    </div>
+                    <div class="form-group">
+                        <label class="checkbox-label">
+                            <input type="checkbox" id="sendMediaToggle">
+                            <span>Send Media</span>
+                        </label>
+                    </div>
+                    <div id="mediaInputs" style="display: none;">
+                        <div class="form-group">
+                            <label>Select File</label>
+                            <input type="file" id="messageMedia" class="cyber-input" accept="image/*,video/*,audio/*,application/pdf">
+                        </div>
+                    </div>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn-secondary modal-close">Cancel</button>
+                    <button type="submit" class="btn-cyber">
+                        <span class="btn-content"><i class="fas fa-paper-plane"></i> Send</span>
+                        <span class="btn-glow"></span>
+                    </button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- Webhooks Modal -->
+    <div class="modal" id="webhooksModal">
+        <div class="modal-backdrop"></div>
+        <div class="modal-dialog cyber-card large">
+            <div class="modal-header">
+                <h3>Manage Webhooks</h3>
+                <button class="btn-close modal-close">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            <div class="modal-body">
+                <input type="hidden" id="webhookAccountId">
+                <div id="webhooksList"></div>
+            </div>
+            <div class="modal-footer">
+                <button class="btn-cyber" id="addWebhookBtn">
+                    <span class="btn-content"><i class="fas fa-plus"></i> Add Webhook</span>
+                    <span class="btn-glow"></span>
+                </button>
+                <button class="btn-secondary modal-close">Close</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Create Webhook Modal -->
+    <div class="modal" id="createWebhookModal">
+        <div class="modal-backdrop"></div>
+        <div class="modal-dialog cyber-card">
+            <div class="modal-header">
+                <h3>Create Webhook</h3>
+                <button class="btn-close modal-close">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            <form id="createWebhookForm">
+                <input type="hidden" id="newWebhookAccountId">
+                <div class="modal-body">
+                    <div class="form-group">
+                        <label>Webhook URL</label>
+                        <input type="url" id="webhookUrl" class="cyber-input" required placeholder="https://your-webhook-url.com/webhook">
+                    </div>
+                    <div class="form-group">
+                        <label>Secret Key (Optional)</label>
+                        <input type="text" id="webhookSecret" class="cyber-input" placeholder="Enter a secret key for webhook verification">
+                        <small style="color: var(--text-secondary); font-size: 12px;">This will be sent as 'x-webhook-secret' header</small>
+                    </div>
+                    <div class="form-group">
+                        <label class="checkbox-label">
+                            <input type="checkbox" id="webhookActive" checked>
+                            <span>Active</span>
+                        </label>
+                    </div>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn-secondary modal-close">Cancel</button>
+                    <button type="submit" class="btn-cyber">
+                        <span class="btn-content"><i class="fas fa-plus"></i> Create</span>
+                        <span class="btn-glow"></span>
+                    </button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <script src="/js/chart.min.js"></script>
+    <script src="/socket.io/socket.io.js"></script>
+    <script src="/js/dashboard.js"></script>
+</body>
+</html>
